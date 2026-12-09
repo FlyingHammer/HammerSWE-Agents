@@ -13,19 +13,31 @@ Keep this Hammer fork checkout available at its installed location. Active proje
 
 ## Choose an independent edition
 
-From a product Git root, replace the CLI path with this fork's actual checkout:
+From your new product project directory, run one command using your Hammer checkout's actual path:
 
 ```bash
-HAMMER_CLI=/workspace/HammerSWE-Agents/scripts/hammer-swe.js
-node "$HAMMER_CLI" setup "$PWD" codex "$(codex --version)"
+# Codex project
+node /path/to/HammerSWE-Agents/install-hammer-swe.js codex
+
+# OR Claude Code project
+node /path/to/HammerSWE-Agents/install-hammer-swe.js claude
 ```
 
-For a separate Claude Code project:
+The script detects the selected tool's actual version and uses the current directory. You can also pass a project path (quote paths containing spaces):
 
 ```bash
-HAMMER_CLI=/workspace/HammerSWE-Agents/scripts/hammer-swe.js
-node "$HAMMER_CLI" setup "$PWD" claude "$(claude --version)"
+node /path/to/HammerSWE-Agents/install-hammer-swe.js codex "/path/to/my project"
 ```
+
+For a new directory that is not yet a Git repository, explicitly initialize Git during setup:
+
+```bash
+node /path/to/HammerSWE-Agents/install-hammer-swe.js codex . --init-git
+```
+
+Create the project directory first. The installer requires Node.js >=18, Git and the selected tool on PATH; it does not download tools or change global settings. It refuses nested repository setup, missing tool versions, conflicting files and edition switches. Identical installation can be repeated safely. From the Hammer checkout, the equivalent shortcut is `npm run hammer:install -- codex /path/to/project`. Use `node install-hammer-swe.js --help` for usage. Linux subprocess execution is tested; Windows tool wrappers and native runtime discovery remain subject to the existing runtime limitations.
+
+The underlying `node scripts/hammer-swe.js setup PROJECT EDITION RUNTIME_VERSION` command remains available for controlled automation. The new script supplies those arguments automatically.
 
 Use the installed tool's actual version, not an invented compatibility label. Setup creates only the selected `.agents/skills/hammer-swe/SKILL.md` (Codex) or `.claude/skills/hammer-swe/SKILL.md` (Claude), `.hammer/config.json`, six pinned selected definition bodies, four templates and ECC license attribution. It does not overwrite existing skills/settings or load unrelated plugins/hooks/connectors. An identical repeat is safe; conflicts and switching an existing project to the other edition fail. Do not edit hashes to force compatibility.
 
