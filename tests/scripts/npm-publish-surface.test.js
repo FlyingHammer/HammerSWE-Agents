@@ -134,6 +134,7 @@ function buildExpectedPublishPaths(repoRoot) {
     "scripts/antigravity",
     ".mcp.json",
     "install.sh",
+    "install-hammer-swe.js",
     "install.ps1",
     "schemas",
     "agent.yaml",
