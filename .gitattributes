@@ -5,3 +5,6 @@
 *.jpeg binary
 *.gif binary
 *.ico binary
+
+# Preserve verbatim PRD Markdown hard line breaks and its reviewed source hash.
+docs/hammer-swe/prd-v1.2.md whitespace=-blank-at-eol

@@ -1,0 +1,9 @@
+{
+  "goals": ["Replace with the user's observable product goal"],
+  "scope": ["Bounded in-scope behavior"],
+  "exclusions": ["Explicitly excluded behavior"],
+  "assumptions": [],
+  "evidence": ["User request or inspected source reference"],
+  "openDecisions": [],
+  "criteria": [{"id":"AC1","given":"Concrete starting condition","when":"Observable trigger","then":"Measurable expected outcome","verification":"Relevant actual check"}]
+}

@@ -1,0 +1,458 @@
+
+> ecc-universal@2.2.3 test:validators
+> node scripts/ci/check-unicode-safety.js && node scripts/ci/validate-agents.js && node scripts/ci/validate-commands.js && node scripts/ci/validate-rules.js && node scripts/ci/validate-skills.js && node scripts/ci/validate-skill-host-compat.js && node scripts/ci/validate-hooks.js && node scripts/ci/check-hooks-schema-keys.js && node scripts/ci/validate-install-manifests.js && node scripts/ci/validate-context-profiles.js && node scripts/ci/validate-carrier-closure.js && node scripts/ci/validate-no-personal-paths.js && npm run catalog:check && npm run command-registry:check
+
+Unicode safety check passed.
+Validated 72 agent files
+Validated 99 command files
+Validated 122 rule files
+Validated 847 skill directories
+WARN: accessibility/SKILL.md - missing '## When to Activate' section
+WARN: agent-eval/SKILL.md - missing '## Anti-Patterns' section
+WARN: agent-harness-construction/SKILL.md - missing '## When to Activate' section
+WARN: agent-introspection-debugging/SKILL.md - missing '## Anti-Patterns' section
+WARN: agent-payment-x402/SKILL.md - missing '## When to Activate' section
+WARN: agent-payment-x402/SKILL.md - missing '## Anti-Patterns' section
+WARN: agent-payment-x402/SKILL.md - body is 593 lines (CONTRIBUTING target 500)
+WARN: agent-runtime-gateway-smoke-test/SKILL.md - missing '## Anti-Patterns' section
+WARN: agent-security-hardening/SKILL.md - missing '## Anti-Patterns' section
+WARN: agent-sort/SKILL.md - missing '## When to Activate' section
+WARN: agent-sort/SKILL.md - missing '## Anti-Patterns' section
+WARN: agentic-engineering/SKILL.md - missing '## When to Activate' section
+WARN: agentic-engineering/SKILL.md - missing '## Anti-Patterns' section
+WARN: ai-first-engineering/SKILL.md - missing '## When to Activate' section
+WARN: ai-first-engineering/SKILL.md - missing '## Anti-Patterns' section
+WARN: ai-regression-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: api-connector-builder/SKILL.md - missing '## When to Activate' section
+WARN: api-connector-builder/SKILL.md - missing '## Anti-Patterns' section
+WARN: api-design/SKILL.md - missing '## Anti-Patterns' section
+WARN: api-design/SKILL.md - body is 525 lines (CONTRIBUTING target 500)
+WARN: architecture-decision-records/SKILL.md - missing '## Anti-Patterns' section
+WARN: article-writing/SKILL.md - missing '## Anti-Patterns' section
+WARN: automation-audit-ops/SKILL.md - missing '## When to Activate' section
+WARN: automation-audit-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: autonomous-agent-harness/SKILL.md - missing '## Anti-Patterns' section
+WARN: autonomous-loops/SKILL.md - missing '## When to Activate' section
+WARN: autonomous-loops/SKILL.md - body is 618 lines (CONTRIBUTING target 500)
+WARN: backend-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: backend-patterns/SKILL.md - body is 563 lines (CONTRIBUTING target 500)
+WARN: benchmark/SKILL.md - missing '## When to Activate' section
+WARN: benchmark/SKILL.md - missing '## Anti-Patterns' section
+WARN: benchmark-optimization-loop/SKILL.md - missing '## Anti-Patterns' section
+WARN: bengali-nlp/SKILL.md - missing '## Anti-Patterns' section
+WARN: blender-motion-state-inspection/SKILL.md - missing '## When to Activate' section
+WARN: blueprint/SKILL.md - missing '## When to Activate' section
+WARN: blueprint/SKILL.md - missing '## Anti-Patterns' section
+WARN: brand-voice/SKILL.md - missing '## Anti-Patterns' section
+WARN: browser-qa/SKILL.md - missing '## When to Activate' section
+WARN: browser-qa/SKILL.md - missing '## Anti-Patterns' section
+WARN: bun-runtime/SKILL.md - missing '## When to Activate' section
+WARN: bun-runtime/SKILL.md - missing '## Anti-Patterns' section
+WARN: canary-watch/SKILL.md - missing '## When to Activate' section
+WARN: canary-watch/SKILL.md - missing '## Anti-Patterns' section
+WARN: carrier-relationship-management/SKILL.md - missing '## When to Activate' section
+WARN: carrier-relationship-management/SKILL.md - missing '## Anti-Patterns' section
+WARN: cisco-ios-patterns/SKILL.md - missing '## When to Activate' section
+WARN: ck/SKILL.md - missing '## When to Activate' section
+WARN: ck/SKILL.md - missing '## Anti-Patterns' section
+WARN: click-path-audit/SKILL.md - missing '## When to Activate' section
+WARN: click-path-audit/SKILL.md - missing '## Anti-Patterns' section
+WARN: clickhouse-io/SKILL.md - missing '## Anti-Patterns' section
+WARN: code-tour/SKILL.md - missing '## When to Activate' section
+WARN: codebase-onboarding/SKILL.md - missing '## When to Activate' section
+WARN: codehealth-mcp/SKILL.md - missing '## Anti-Patterns' section
+WARN: coding-standards/SKILL.md - missing '## Anti-Patterns' section
+WARN: coding-standards/SKILL.md - body is 552 lines (CONTRIBUTING target 500)
+WARN: config-health/SKILL.md - missing '## Anti-Patterns' section
+WARN: configure-ecc/SKILL.md - missing '## When to Activate' section
+WARN: configure-ecc/SKILL.md - missing '## Anti-Patterns' section
+WARN: connections-optimizer/SKILL.md - missing '## Anti-Patterns' section
+WARN: content-engine/SKILL.md - missing '## Anti-Patterns' section
+WARN: context-budget/SKILL.md - missing '## When to Activate' section
+WARN: context-budget/SKILL.md - missing '## Anti-Patterns' section
+WARN: continuous-agent-loop/SKILL.md - missing '## When to Activate' section
+WARN: continuous-agent-loop/SKILL.md - missing '## Anti-Patterns' section
+WARN: continuous-learning/SKILL.md - missing '## Anti-Patterns' section
+WARN: continuous-learning-v2/SKILL.md - missing '## Anti-Patterns' section
+WARN: cost-tracking/SKILL.md - missing '## When to Activate' section
+WARN: council/SKILL.md - missing '## When to Activate' section
+WARN: council-multi-model/SKILL.md - missing '## Anti-Patterns' section
+WARN: counterparty-channel-discipline/SKILL.md - missing '## When to Activate' section
+WARN: counterparty-channel-discipline/SKILL.md - missing '## Anti-Patterns' section
+WARN: cpp-coding-standards/SKILL.md - missing '## When to Activate' section
+WARN: cpp-coding-standards/SKILL.md - missing '## Anti-Patterns' section
+WARN: cpp-coding-standards/SKILL.md - body is 725 lines (CONTRIBUTING target 500)
+WARN: cpp-testing/SKILL.md - missing '## When to Activate' section
+WARN: cpp-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: crosspost/SKILL.md - missing '## Anti-Patterns' section
+WARN: csharp-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: customer-billing-ops/SKILL.md - missing '## When to Activate' section
+WARN: customer-billing-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: customs-trade-compliance/SKILL.md - missing '## When to Activate' section
+WARN: customs-trade-compliance/SKILL.md - missing '## Anti-Patterns' section
+WARN: dart-flutter-patterns/SKILL.md - missing '## When to Activate' section
+WARN: dart-flutter-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: dart-flutter-patterns/SKILL.md - body is 565 lines (CONTRIBUTING target 500)
+WARN: dashboard-builder/SKILL.md - missing '## When to Activate' section
+WARN: dashboard-builder/SKILL.md - missing '## Anti-Patterns' section
+WARN: data-scraper-agent/SKILL.md - body is 792 lines (CONTRIBUTING target 500)
+WARN: data-throughput-accelerator/SKILL.md - missing '## When to Activate' section
+WARN: data-throughput-accelerator/SKILL.md - missing '## Anti-Patterns' section
+WARN: database-migrations/SKILL.md - body is 503 lines (CONTRIBUTING target 500)
+WARN: deep-research/SKILL.md - missing '## Anti-Patterns' section
+WARN: deepseek-harness-setup/SKILL.md - missing '## When to Activate' section
+WARN: deepseek-harness-setup/SKILL.md - missing '## Anti-Patterns' section
+WARN: defi-amm-security/SKILL.md - missing '## When to Activate' section
+WARN: defi-amm-security/SKILL.md - missing '## Anti-Patterns' section
+WARN: delivery-gate/SKILL.md - missing '## When to Activate' section
+WARN: delivery-gate/SKILL.md - missing '## Anti-Patterns' section
+WARN: deployment-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: design-system/SKILL.md - missing '## When to Activate' section
+WARN: design-system/SKILL.md - missing '## Anti-Patterns' section
+WARN: devfleet/SKILL.md - missing '## When to Activate' section
+WARN: devfleet/SKILL.md - missing '## Anti-Patterns' section
+WARN: django-celery/SKILL.md - body is 506 lines (CONTRIBUTING target 500)
+WARN: django-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: django-patterns/SKILL.md - body is 736 lines (CONTRIBUTING target 500)
+WARN: django-security/SKILL.md - missing '## Anti-Patterns' section
+WARN: django-security/SKILL.md - body is 642 lines (CONTRIBUTING target 500)
+WARN: django-tdd/SKILL.md - missing '## Anti-Patterns' section
+WARN: django-tdd/SKILL.md - body is 731 lines (CONTRIBUTING target 500)
+WARN: django-verification/SKILL.md - missing '## Anti-Patterns' section
+WARN: dmux-workflows/SKILL.md - missing '## Anti-Patterns' section
+WARN: docker-patterns/SKILL.md - missing '## When to Activate' section
+WARN: docker-patterns/SKILL.md - body is 560 lines (CONTRIBUTING target 500)
+WARN: docs-governance/SKILL.md - missing '## Anti-Patterns' section
+WARN: documentation-lookup/SKILL.md - missing '## When to Activate' section
+WARN: documentation-lookup/SKILL.md - missing '## Anti-Patterns' section
+WARN: dynamic-workflow-mode/SKILL.md - missing '## When to Activate' section
+WARN: e2e-testing/SKILL.md - missing '## When to Activate' section
+WARN: e2e-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: ecc-contribution-review/SKILL.md - missing '## When to Activate' section
+WARN: ecc-contribution-review/SKILL.md - missing '## Anti-Patterns' section
+WARN: ecc-guide/SKILL.md - missing '## When to Activate' section
+WARN: ecc-guide/SKILL.md - missing '## Anti-Patterns' section
+WARN: ecc-recipes/SKILL.md - missing '## Anti-Patterns' section
+WARN: ecc-tools-cost-audit/SKILL.md - missing '## When to Activate' section
+WARN: ecc-tools-cost-audit/SKILL.md - missing '## Anti-Patterns' section
+WARN: email-ops/SKILL.md - missing '## When to Activate' section
+WARN: email-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: energy-procurement/SKILL.md - missing '## When to Activate' section
+WARN: energy-procurement/SKILL.md - missing '## Anti-Patterns' section
+WARN: enterprise-agent-ops/SKILL.md - missing '## When to Activate' section
+WARN: enterprise-agent-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: error-handling/SKILL.md - missing '## Anti-Patterns' section
+WARN: esign-field-placement/SKILL.md - missing '## When to Activate' section
+WARN: esign-field-placement/SKILL.md - missing '## Anti-Patterns' section
+WARN: eval-harness/SKILL.md - missing '## Anti-Patterns' section
+WARN: evm-token-decimals/SKILL.md - missing '## When to Activate' section
+WARN: evm-token-decimals/SKILL.md - missing '## Anti-Patterns' section
+WARN: exa-search/SKILL.md - missing '## Anti-Patterns' section
+WARN: fal-ai-media/SKILL.md - missing '## Anti-Patterns' section
+WARN: fastapi-patterns/SKILL.md - missing '## When to Activate' section
+WARN: fastapi-patterns/SKILL.md - body is 515 lines (CONTRIBUTING target 500)
+WARN: finance-billing-ops/SKILL.md - missing '## When to Activate' section
+WARN: finance-billing-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: flutter-dart-code-review/SKILL.md - missing '## When to Activate' section
+WARN: flutter-dart-code-review/SKILL.md - missing '## Anti-Patterns' section
+WARN: frontend-design-direction/SKILL.md - missing '## When to Activate' section
+WARN: frontend-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: frontend-patterns/SKILL.md - body is 658 lines (CONTRIBUTING target 500)
+WARN: fsharp-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: gan-style-harness/SKILL.md - missing '## When to Activate' section
+WARN: gateguard/SKILL.md - body is 725 lines (CONTRIBUTING target 500)
+WARN: generating-python-installer/SKILL.md - missing '## Anti-Patterns' section
+WARN: generating-python-installer/SKILL.md - body is 821 lines (CONTRIBUTING max 800)
+WARN: git-workflow/SKILL.md - body is 717 lines (CONTRIBUTING target 500)
+WARN: github-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: godot-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: golang-patterns/SKILL.md - body is 682 lines (CONTRIBUTING target 500)
+WARN: golang-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: golang-testing/SKILL.md - body is 722 lines (CONTRIBUTING target 500)
+WARN: google-workspace-ops/SKILL.md - missing '## When to Activate' section
+WARN: google-workspace-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: healthcare-cdss-patterns/SKILL.md - missing '## When to Activate' section
+WARN: healthcare-cdss-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: healthcare-emr-patterns/SKILL.md - missing '## When to Activate' section
+WARN: healthcare-emr-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: healthcare-eval-harness/SKILL.md - missing '## When to Activate' section
+WARN: healthcare-eval-harness/SKILL.md - missing '## Anti-Patterns' section
+WARN: healthcare-phi-compliance/SKILL.md - missing '## When to Activate' section
+WARN: healthcare-phi-compliance/SKILL.md - missing '## Anti-Patterns' section
+WARN: hermes-imports/SKILL.md - missing '## When to Activate' section
+WARN: hermes-imports/SKILL.md - missing '## Anti-Patterns' section
+WARN: hexagonal-architecture/SKILL.md - missing '## When to Activate' section
+WARN: hipaa-compliance/SKILL.md - missing '## When to Activate' section
+WARN: hipaa-compliance/SKILL.md - missing '## Anti-Patterns' section
+WARN: homelab-network-readiness/SKILL.md - missing '## When to Activate' section
+WARN: homelab-network-setup/SKILL.md - missing '## When to Activate' section
+WARN: homelab-pihole-dns/SKILL.md - missing '## When to Activate' section
+WARN: homelab-vlan-segmentation/SKILL.md - missing '## When to Activate' section
+WARN: homelab-wireguard-vpn/SKILL.md - missing '## When to Activate' section
+WARN: hookify-rules/SKILL.md - missing '## When to Activate' section
+WARN: hookify-rules/SKILL.md - missing '## Anti-Patterns' section
+WARN: i18n-sync/SKILL.md - missing '## Anti-Patterns' section
+WARN: intent-driven-development/SKILL.md - missing '## Anti-Patterns' section
+WARN: inventory-demand-planning/SKILL.md - missing '## When to Activate' section
+WARN: inventory-demand-planning/SKILL.md - missing '## Anti-Patterns' section
+WARN: investor-materials/SKILL.md - missing '## Anti-Patterns' section
+WARN: investor-outreach/SKILL.md - missing '## Anti-Patterns' section
+WARN: iterative-retrieval/SKILL.md - missing '## Anti-Patterns' section
+WARN: ito-baskets/SKILL.md - missing '## When to Activate' section
+WARN: ito-baskets/SKILL.md - missing '## Anti-Patterns' section
+WARN: ito-compute/SKILL.md - missing '## When to Activate' section
+WARN: ito-compute/SKILL.md - missing '## Anti-Patterns' section
+WARN: ito-inference/SKILL.md - missing '## When to Activate' section
+WARN: ito-inference/SKILL.md - missing '## Anti-Patterns' section
+WARN: ito-training/SKILL.md - missing '## When to Activate' section
+WARN: ito-training/SKILL.md - missing '## Anti-Patterns' section
+WARN: java-coding-standards/SKILL.md - missing '## When to Activate' section
+WARN: java-coding-standards/SKILL.md - missing '## Anti-Patterns' section
+WARN: jira-integration/SKILL.md - missing '## Anti-Patterns' section
+WARN: jpa-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: knowledge-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: kotlin-exposed-patterns/SKILL.md - missing '## When to Activate' section
+WARN: kotlin-exposed-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: kotlin-exposed-patterns/SKILL.md - body is 721 lines (CONTRIBUTING target 500)
+WARN: kotlin-ktor-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: kotlin-ktor-patterns/SKILL.md - body is 691 lines (CONTRIBUTING target 500)
+WARN: kotlin-patterns/SKILL.md - missing '## When to Activate' section
+WARN: kotlin-patterns/SKILL.md - body is 713 lines (CONTRIBUTING target 500)
+WARN: kotlin-testing/SKILL.md - missing '## When to Activate' section
+WARN: kotlin-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: kotlin-testing/SKILL.md - body is 826 lines (CONTRIBUTING max 800)
+WARN: kubernetes-patterns/SKILL.md - body is 793 lines (CONTRIBUTING target 500)
+WARN: laravel-patterns/SKILL.md - missing '## When to Activate' section
+WARN: laravel-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: laravel-plugin-discovery/SKILL.md - missing '## When to Activate' section
+WARN: laravel-plugin-discovery/SKILL.md - missing '## Anti-Patterns' section
+WARN: laravel-security/SKILL.md - missing '## Anti-Patterns' section
+WARN: laravel-security/SKILL.md - body is 951 lines (CONTRIBUTING max 800)
+WARN: laravel-tdd/SKILL.md - missing '## Anti-Patterns' section
+WARN: laravel-tdd/SKILL.md - body is 676 lines (CONTRIBUTING target 500)
+WARN: laravel-verification/SKILL.md - missing '## When to Activate' section
+WARN: laravel-verification/SKILL.md - missing '## Anti-Patterns' section
+WARN: latency-critical-systems/SKILL.md - missing '## When to Activate' section
+WARN: latency-critical-systems/SKILL.md - missing '## Anti-Patterns' section
+WARN: lead-intelligence/SKILL.md - missing '## Anti-Patterns' section
+WARN: leanrea/SKILL.md - missing '## Anti-Patterns' section
+WARN: living-docs-governance/SKILL.md - missing '## Anti-Patterns' section
+WARN: llm-trading-agent-security/SKILL.md - missing '## When to Activate' section
+WARN: llm-trading-agent-security/SKILL.md - missing '## Anti-Patterns' section
+WARN: logistics-exception-management/SKILL.md - missing '## When to Activate' section
+WARN: logistics-exception-management/SKILL.md - missing '## Anti-Patterns' section
+WARN: loop-design-check/SKILL.md - missing '## When to Activate' section
+WARN: loop-design-check/SKILL.md - missing '## Anti-Patterns' section
+WARN: make-interfaces-feel-better/SKILL.md - missing '## When to Activate' section
+WARN: make-interfaces-feel-better/SKILL.md - missing '## Anti-Patterns' section
+WARN: manim-video/SKILL.md - missing '## Anti-Patterns' section
+WARN: market-research/SKILL.md - missing '## Anti-Patterns' section
+WARN: marketing-campaign/SKILL.md - missing '## Anti-Patterns' section
+WARN: master-agreement-generator/SKILL.md - missing '## When to Activate' section
+WARN: master-agreement-generator/SKILL.md - missing '## Anti-Patterns' section
+WARN: mcp-server-patterns/SKILL.md - missing '## When to Activate' section
+WARN: mcp-server-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: messages-ops/SKILL.md - missing '## When to Activate' section
+WARN: messages-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: ml-adoption-playbook/SKILL.md - missing '## Anti-Patterns' section
+WARN: motion-advanced/SKILL.md - body is 598 lines (CONTRIBUTING target 500)
+WARN: mysql-patterns/SKILL.md - missing '## When to Activate' section
+WARN: nanoclaw-repl/SKILL.md - missing '## When to Activate' section
+WARN: nanoclaw-repl/SKILL.md - missing '## Anti-Patterns' section
+WARN: nasiko-control-plane/SKILL.md - missing '## When to Activate' section
+WARN: nasiko-control-plane/SKILL.md - missing '## Anti-Patterns' section
+WARN: nestjs-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: netmiko-ssh-automation/SKILL.md - missing '## When to Activate' section
+WARN: network-bgp-diagnostics/SKILL.md - missing '## When to Activate' section
+WARN: network-config-validation/SKILL.md - missing '## When to Activate' section
+WARN: network-interface-health/SKILL.md - missing '## When to Activate' section
+WARN: nextjs-turbopack/SKILL.md - missing '## When to Activate' section
+WARN: nextjs-turbopack/SKILL.md - missing '## Anti-Patterns' section
+WARN: nodejs-keccak256/SKILL.md - missing '## When to Activate' section
+WARN: nodejs-keccak256/SKILL.md - missing '## Anti-Patterns' section
+WARN: nutrient-document-processing/SKILL.md - missing '## When to Activate' section
+WARN: nutrient-document-processing/SKILL.md - missing '## Anti-Patterns' section
+WARN: nuxt4-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: openclaw-persona-forge/SKILL.md - missing '## When to Activate' section
+WARN: openclaw-persona-forge/SKILL.md - missing '## Anti-Patterns' section
+WARN: operator-approval-loop/SKILL.md - missing '## When to Activate' section
+WARN: operator-approval-loop/SKILL.md - missing '## Anti-Patterns' section
+WARN: orch-add-feature/SKILL.md - missing '## When to Activate' section
+WARN: orch-add-feature/SKILL.md - missing '## Anti-Patterns' section
+WARN: orch-build-mvp/SKILL.md - missing '## When to Activate' section
+WARN: orch-build-mvp/SKILL.md - missing '## Anti-Patterns' section
+WARN: orch-change-feature/SKILL.md - missing '## When to Activate' section
+WARN: orch-change-feature/SKILL.md - missing '## Anti-Patterns' section
+WARN: orch-fix-defect/SKILL.md - missing '## When to Activate' section
+WARN: orch-fix-defect/SKILL.md - missing '## Anti-Patterns' section
+WARN: orch-pipeline/SKILL.md - missing '## When to Activate' section
+WARN: orch-pipeline/SKILL.md - missing '## Anti-Patterns' section
+WARN: orch-refine-code/SKILL.md - missing '## When to Activate' section
+WARN: orch-refine-code/SKILL.md - missing '## Anti-Patterns' section
+WARN: parallel-execution-optimizer/SKILL.md - missing '## When to Activate' section
+WARN: parallel-execution-optimizer/SKILL.md - missing '## Anti-Patterns' section
+WARN: perl-patterns/SKILL.md - body is 506 lines (CONTRIBUTING target 500)
+WARN: perl-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: plan-canvas/SKILL.md - missing '## When to Activate' section
+WARN: plan-orchestrate/SKILL.md - missing '## When to Activate' section
+WARN: plan-orchestrate/SKILL.md - missing '## Anti-Patterns' section
+WARN: plankton-code-quality/SKILL.md - missing '## When to Activate' section
+WARN: plankton-code-quality/SKILL.md - missing '## Anti-Patterns' section
+WARN: postgres-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: prediction-market-oracle-research/SKILL.md - missing '## When to Activate' section
+WARN: prediction-market-oracle-research/SKILL.md - missing '## Anti-Patterns' section
+WARN: prediction-market-risk-review/SKILL.md - missing '## When to Activate' section
+WARN: prediction-market-risk-review/SKILL.md - missing '## Anti-Patterns' section
+WARN: product-capability/SKILL.md - missing '## When to Activate' section
+WARN: product-capability/SKILL.md - missing '## Anti-Patterns' section
+WARN: product-lens/SKILL.md - missing '## When to Activate' section
+WARN: product-lens/SKILL.md - missing '## Anti-Patterns' section
+WARN: production-audit/SKILL.md - missing '## When to Activate' section
+WARN: production-scheduling/SKILL.md - missing '## When to Activate' section
+WARN: production-scheduling/SKILL.md - missing '## Anti-Patterns' section
+WARN: project-flow-ops/SKILL.md - missing '## When to Activate' section
+WARN: project-flow-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: prompt-caching-strategy/SKILL.md - missing '## Anti-Patterns' section
+WARN: prompt-optimizer/SKILL.md - missing '## When to Activate' section
+WARN: prompt-optimizer/SKILL.md - missing '## Anti-Patterns' section
+WARN: python-patterns/SKILL.md - body is 752 lines (CONTRIBUTING target 500)
+WARN: python-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: python-testing/SKILL.md - body is 826 lines (CONTRIBUTING max 800)
+WARN: quality-nonconformance/SKILL.md - missing '## When to Activate' section
+WARN: quality-nonconformance/SKILL.md - missing '## Anti-Patterns' section
+WARN: quarkus-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: quarkus-patterns/SKILL.md - body is 724 lines (CONTRIBUTING target 500)
+WARN: quarkus-security/SKILL.md - missing '## Anti-Patterns' section
+WARN: quarkus-tdd/SKILL.md - missing '## When to Activate' section
+WARN: quarkus-tdd/SKILL.md - missing '## Anti-Patterns' section
+WARN: quarkus-tdd/SKILL.md - body is 813 lines (CONTRIBUTING max 800)
+WARN: quarkus-verification/SKILL.md - missing '## Anti-Patterns' section
+WARN: rails-security/SKILL.md - missing '## Anti-Patterns' section
+WARN: rails-security/SKILL.md - body is 525 lines (CONTRIBUTING target 500)
+WARN: ralphinho-rfc-pipeline/SKILL.md - missing '## When to Activate' section
+WARN: ralphinho-rfc-pipeline/SKILL.md - missing '## Anti-Patterns' section
+WARN: react-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: react-performance/SKILL.md - missing '## Anti-Patterns' section
+WARN: react-performance/SKILL.md - body is 576 lines (CONTRIBUTING target 500)
+WARN: recsys-pipeline-architect/SKILL.md - missing '## When to Activate' section
+WARN: recursive-decision-ledger/SKILL.md - missing '## When to Activate' section
+WARN: recursive-decision-ledger/SKILL.md - missing '## Anti-Patterns' section
+WARN: remotion-video-creation/SKILL.md - missing '## When to Activate' section
+WARN: remotion-video-creation/SKILL.md - missing '## Anti-Patterns' section
+WARN: repo-scan/SKILL.md - missing '## When to Activate' section
+WARN: repo-scan/SKILL.md - missing '## Anti-Patterns' section
+WARN: research-ops/SKILL.md - missing '## When to Activate' section
+WARN: research-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: returns-reverse-logistics/SKILL.md - missing '## When to Activate' section
+WARN: returns-reverse-logistics/SKILL.md - missing '## Anti-Patterns' section
+WARN: roundhouse-x402/SKILL.md - missing '## When to Activate' section
+WARN: roundhouse-x402/SKILL.md - missing '## Anti-Patterns' section
+WARN: rules-distill/SKILL.md - missing '## When to Activate' section
+WARN: rules-distill/SKILL.md - missing '## Anti-Patterns' section
+WARN: rust-patterns/SKILL.md - missing '## When to Activate' section
+WARN: rust-patterns/SKILL.md - body is 501 lines (CONTRIBUTING target 500)
+WARN: rust-testing/SKILL.md - missing '## When to Activate' section
+WARN: rust-testing/SKILL.md - missing '## Anti-Patterns' section
+WARN: rust-testing/SKILL.md - body is 502 lines (CONTRIBUTING target 500)
+WARN: safety-guard/SKILL.md - missing '## When to Activate' section
+WARN: safety-guard/SKILL.md - missing '## Anti-Patterns' section
+WARN: santa-method/SKILL.md - missing '## Anti-Patterns' section
+WARN: scientific-db-pubmed-database/SKILL.md - missing '## When to Activate' section
+WARN: scientific-db-pubmed-database/SKILL.md - missing '## Anti-Patterns' section
+WARN: scientific-db-uspto-database/SKILL.md - missing '## When to Activate' section
+WARN: scientific-db-uspto-database/SKILL.md - missing '## Anti-Patterns' section
+WARN: scientific-pkg-gget/SKILL.md - missing '## When to Activate' section
+WARN: scientific-pkg-gget/SKILL.md - missing '## Anti-Patterns' section
+WARN: scientific-thinking-literature-review/SKILL.md - missing '## When to Activate' section
+WARN: scientific-thinking-literature-review/SKILL.md - missing '## Anti-Patterns' section
+WARN: scientific-thinking-scholar-evaluation/SKILL.md - missing '## When to Activate' section
+WARN: scientific-thinking-scholar-evaluation/SKILL.md - missing '## Anti-Patterns' section
+WARN: search-first/SKILL.md - missing '## When to Activate' section
+WARN: security-bounty-hunter/SKILL.md - missing '## When to Activate' section
+WARN: security-bounty-hunter/SKILL.md - missing '## Anti-Patterns' section
+WARN: security-review/SKILL.md - missing '## Anti-Patterns' section
+WARN: security-review/SKILL.md - body is 512 lines (CONTRIBUTING target 500)
+WARN: security-scan/SKILL.md - missing '## Anti-Patterns' section
+WARN: seo/SKILL.md - missing '## When to Activate' section
+WARN: skill-comply/SKILL.md - missing '## Anti-Patterns' section
+WARN: skill-scout/SKILL.md - missing '## When to Activate' section
+WARN: skill-stocktake/SKILL.md - missing '## When to Activate' section
+WARN: skill-stocktake/SKILL.md - missing '## Anti-Patterns' section
+WARN: social-graph-ranker/SKILL.md - missing '## When to Activate' section
+WARN: social-graph-ranker/SKILL.md - missing '## Anti-Patterns' section
+WARN: social-publisher/SKILL.md - missing '## Anti-Patterns' section
+WARN: springboot-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: springboot-security/SKILL.md - missing '## Anti-Patterns' section
+WARN: springboot-tdd/SKILL.md - missing '## When to Activate' section
+WARN: springboot-tdd/SKILL.md - missing '## Anti-Patterns' section
+WARN: springboot-verification/SKILL.md - missing '## Anti-Patterns' section
+WARN: strategic-compact/SKILL.md - missing '## Anti-Patterns' section
+WARN: taste/SKILL.md - missing '## Anti-Patterns' section
+WARN: tasteforge-video/SKILL.md - missing '## When to Activate' section
+WARN: tasteforge-video/SKILL.md - missing '## Anti-Patterns' section
+WARN: tdd-workflow/SKILL.md - missing '## Anti-Patterns' section
+WARN: tdd-workflow/SKILL.md - body is 595 lines (CONTRIBUTING target 500)
+WARN: team-agent-orchestration/SKILL.md - missing '## When to Activate' section
+WARN: team-agent-orchestration/SKILL.md - missing '## Anti-Patterns' section
+WARN: team-builder/SKILL.md - missing '## When to Activate' section
+WARN: team-builder/SKILL.md - missing '## Anti-Patterns' section
+WARN: terminal-opener/SKILL.md - missing '## When to Activate' section
+WARN: terminal-opener/SKILL.md - missing '## Anti-Patterns' section
+WARN: terminal-ops/SKILL.md - missing '## When to Activate' section
+WARN: terminal-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: tinystruct-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: token-budget-advisor/SKILL.md - missing '## When to Activate' section
+WARN: token-budget-advisor/SKILL.md - missing '## Anti-Patterns' section
+WARN: token-card/SKILL.md - missing '## Anti-Patterns' section
+WARN: typescript-patterns/SKILL.md - body is 593 lines (CONTRIBUTING target 500)
+WARN: ui-canvas/SKILL.md - missing '## When to Activate' section
+WARN: ui-demo/SKILL.md - missing '## When to Activate' section
+WARN: ui-demo/SKILL.md - missing '## Anti-Patterns' section
+WARN: ui-to-vue/SKILL.md - missing '## When to Activate' section
+WARN: ui-to-vue/SKILL.md - missing '## Anti-Patterns' section
+WARN: uncloud/SKILL.md - missing '## Anti-Patterns' section
+WARN: unified-memory/SKILL.md - missing '## When to Activate' section
+WARN: unified-memory/SKILL.md - missing '## Anti-Patterns' section
+WARN: unified-notifications-ops/SKILL.md - missing '## When to Activate' section
+WARN: unified-notifications-ops/SKILL.md - missing '## Anti-Patterns' section
+WARN: verification-loop/SKILL.md - missing '## When to Activate' section
+WARN: verification-loop/SKILL.md - missing '## Anti-Patterns' section
+WARN: video-editing/SKILL.md - missing '## Anti-Patterns' section
+WARN: videodb/SKILL.md - missing '## When to Activate' section
+WARN: videodb/SKILL.md - missing '## Anti-Patterns' section
+WARN: visa-doc-translate/SKILL.md - missing '## When to Activate' section
+WARN: visa-doc-translate/SKILL.md - missing '## Anti-Patterns' section
+WARN: vite-patterns/SKILL.md - missing '## When to Activate' section
+WARN: vite-patterns/SKILL.md - missing '## Anti-Patterns' section
+WARN: web-perimeter-owasp-2025-audit/SKILL.md - missing '## Anti-Patterns' section
+WARN: windows-desktop-e2e/SKILL.md - body is 889 lines (CONTRIBUTING max 800)
+WARN: workspace-surface-audit/SKILL.md - missing '## When to Activate' section
+WARN: workspace-surface-audit/SKILL.md - missing '## Anti-Patterns' section
+WARN: x-api/SKILL.md - missing '## Anti-Patterns' section
+Validated host compatibility for 329 skill directories (422 warnings)
+Validated 28 hook matchers
+Checked 2 hooks config(s): all keys within the documented loader sets
+Validated 49 install modules, 97 install components, and 7 profiles
+Context profiles valid: 329 skills, 40 profile/target projections, triggers 44/329. Native certification: unobserved.
+Carrier closure success: 5 layouts x 2 profiles = 10 projections, 3341 planned files, 85 scripts, 45/45 relative specifiers resolved, 0 escapes, 0 dynamic requires, 0 package imports. Load smoke: deferred.
+Validated: no personal absolute paths in shipped docs/skills/commands
+
+> ecc-universal@2.2.3 catalog:check
+> node scripts/ci/catalog.js --text
+
+Catalog counts:
+- agents: 72
+- commands: 99
+- skills: 329
+
+Documentation counts match the repository catalog.
+
+> ecc-universal@2.2.3 command-registry:check
+> node scripts/ci/generate-command-registry.js --check
+
+Command registry is up to date.
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

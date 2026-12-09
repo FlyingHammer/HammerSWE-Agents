@@ -1,0 +1,8 @@
+{
+  "verdict": "changes_requested",
+  "targets": {"requirements":"EXACT_STATE_DIGEST"},
+  "summary": "Concrete behavior evaluated against exact requirements",
+  "route": "requirements",
+  "findings": [{"id":"F1","requirement":"AC1","artifact":"requirements","severity":"high","owner":"ba","scenario":"Concrete failure scenario","evidence":"Actual source or result reference","resolution":"Required correction","disposition":"open","consequential":false}],
+  "coverage": []
+}

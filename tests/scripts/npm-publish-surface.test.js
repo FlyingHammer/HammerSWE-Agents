@@ -64,6 +64,7 @@ function buildExpectedPublishPaths(repoRoot) {
   const extraPaths = [
     "manifests",
     "scripts/ecc.js",
+    "scripts/hammer-swe.js",
     "scripts/eval-harness.js",
     "examples/eval-harness",
     "scripts/feedback.js",
@@ -146,6 +147,7 @@ function buildExpectedPublishPaths(repoRoot) {
     "docs/CODEX-NAVIGATION-GUIDE.md",
     "docs/COMMAND-AGENT-MAP.md",
     "docs/ROADMAP.md",
+    "docs/hammer-swe",
     "docs/MISTRAL-VIBE-GUIDE.md",
     "docs/design/ecc-memory-vault.md",
     "docs/design/context-profiles.md",
