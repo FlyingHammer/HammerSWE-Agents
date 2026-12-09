@@ -1,0 +1,596 @@
+
+> ecc-universal@2.2.3 lint
+> eslint . && markdownlint '**/*.md' --ignore node_modules
+
+
+/workspace/HammerSWE-Agents/.codebuddy/install.js
+  146:1  warning  Function 'doInstall' has a complexity of 24. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/.codebuddy/uninstall.js
+  119:1  warning  Async function 'doUninstall' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/context-profiles/ai-eval.js
+  6:1  warning  Function 'main' has a complexity of 34. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/cases/sentinel-api/check.cjs
+  47:11  warning  Async arrow function has a complexity of 32. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/cases/webhook-relay/check.cjs
+  53:11  warning  Async arrow function has a complexity of 25. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/cases3/chained-tickets/steps/01-core/check.cjs
+  26:11  warning  Async arrow function has a complexity of 28. Maximum allowed is 20  complexity
+  44:11  warning  'code' is never reassigned. Use 'const' instead                     prefer-const
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/cases3/idempotent-webhooks/check.cjs
+  27:11  warning  Async arrow function has a complexity of 38. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/cases3/production-ready/check.cjs
+  26:11  warning  Async arrow function has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/cases4/chained-tickets/steps/01-core/check.cjs
+  26:11  warning  Async arrow function has a complexity of 28. Maximum allowed is 20  complexity
+  44:11  warning  'code' is never reassigned. Use 'const' instead                     prefer-const
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/cases4/idempotent-webhooks/check.cjs
+  27:11  warning  Async arrow function has a complexity of 38. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/cases4/production-ready/check.cjs
+  26:11  warning  Async arrow function has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/reference/sentinel-api/src/app.js
+  41:39  warning  Arrow function has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/reference2/forge-cli/src/cli.js
+  19:1  warning  Function 'run' has a complexity of 31. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/reference3/chained-tickets/src/store.js
+  8:7  warning  'links' is never reassigned. Use 'const' instead  prefer-const
+
+/workspace/HammerSWE-Agents/docker/context-profiles/complex-eval/reference4/chained-tickets/src/store.js
+  8:7  warning  'links' is never reassigned. Use 'const' instead  prefer-const
+
+/workspace/HammerSWE-Agents/docker/gateguard-effectiveness/lib.js
+  201:1  warning  Function 'parseStream' has a complexity of 26. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/docker/gateguard-effectiveness/run-intent.js
+   45:1  warning  Function 'parseArgs' has a complexity of 38. Maximum allowed is 20  complexity
+  216:1  warning  Function 'main' has a complexity of 33. Maximum allowed is 20       complexity
+
+/workspace/HammerSWE-Agents/docker/gateguard-effectiveness/run.js
+   31:1   warning  Function 'parseArgs' has a complexity of 26. Maximum allowed is 20  complexity
+  144:41  warning  Arrow function has a complexity of 23. Maximum allowed is 20        complexity
+
+/workspace/HammerSWE-Agents/docker/gateguard-effectiveness/session.js
+  74:1  warning  Function 'runConversation' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/agent-convert.js
+  112:1  warning  Function 'main' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/antigravity/hook-bridge.js
+  30:1  warning  Function 'normalizeAntigravityToClaude' has a complexity of 35. Maximum allowed is 20  complexity
+  80:1  warning  Async function 'main' has a complexity of 21. Maximum allowed is 20                    complexity
+
+/workspace/HammerSWE-Agents/scripts/astra-review.js
+  93:1  warning  Function 'parseArgs' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/auto-update.js
+  197:1  warning  Function 'runAutoUpdate' has a complexity of 29. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/ci/issue-submission-guard.js
+  68:1  warning  Async function 'moderate' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/ci/validate-commands.js
+  62:1  warning  Function 'validateCommands' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/ci/validate-install-manifests.js
+  71:1  warning  Function 'validateInstallManifests' has a complexity of 51. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/ci/validate-skills.js
+  106:1  warning  Function 'inspectFrontmatter' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/ci/validate-workflow-security.js
+  122:1  warning  Function 'findViolations' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/claw.js
+  361:33  warning  Arrow function has a complexity of 24. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/codex/merge-codex-config.js
+  210:1  warning  Function 'main' has a complexity of 24. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/codex/merge-mcp-config.js
+  207:1  warning  Function 'main' has a complexity of 46. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/dashboard-web.js
+  65:11  warning  'k' is never reassigned. Use 'const' instead  prefer-const
+
+/workspace/HammerSWE-Agents/scripts/dev/gateguard-eval.js
+  58:1  warning  Function 'validateStep' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/antigravity-hook-bridge.js
+  40:1  warning  Function 'adaptAntigravityInputToEcc' has a complexity of 22. Maximum allowed is 20  complexity
+  73:1  warning  Async function 'main' has a complexity of 61. Maximum allowed is 20                  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/cost-tracker.js
+  229:28  warning  Arrow function has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/ecc-context-monitor.js
+  223:1  warning  Function 'run' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/ecc-statusline.js
+  116:1   warning  Function 'buildUsageLines' has a complexity of 21. Maximum allowed is 20  complexity
+  170:30  warning  Arrow function has a complexity of 22. Maximum allowed is 20              complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/gateguard-heredoc.js
+  67:1  warning  Generator function 'iterateHeredocs' has a complexity of 28. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/governance-capture.js
+  173:1  warning  Function 'analyzeForGovernanceEvents' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/hook-input-limits.js
+  33:22  warning  Arrow function has a complexity of 40. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/hookify-runtime.js
+  164:1  warning  Function 'normalizeRule' has a complexity of 27. Maximum allowed is 20  complexity
+  631:1  warning  Function 'run' has a complexity of 22. Maximum allowed is 20            complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/insaits-security-wrapper.js
+  32:28  warning  Arrow function has a complexity of 24. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/lifecycle-hook-bootstrap.js
+  41:1  warning  Async function 'main' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/mcp-health-check.js
+  155:1  warning  Function 'extractMcpTarget' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/plan-canvas-pending.js
+  194:1  warning  Function 'describeItem' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/pre-bash-commit-quality.js
+  535:1  warning  Function 'evaluate' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/quality-gate.js
+  61:1  warning  Function 'maybeRunQualityGate' has a complexity of 28. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/run-with-flags.js
+  206:1  warning  Async function 'runHook' has a complexity of 28. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/session-activity-tracker.js
+  613:1  warning  Function 'buildActivityRow' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/session-start.js
+  292:1  warning  Function 'selectMatchingSession' has a complexity of 25. Maximum allowed is 20  complexity
+  648:1  warning  Async function 'main' has a complexity of 29. Maximum allowed is 20             complexity
+
+/workspace/HammerSWE-Agents/scripts/hooks/suggest-compact.js
+  210:1  warning  Async function 'main' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/install-apply.js
+  93:1  warning  Function 'printHumanPlan' has a complexity of 28. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/install-guided.js
+  248:1  warning  Async function 'main' has a complexity of 38. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/install-plan.js
+  50:1  warning  Function 'parseArgs' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/agent-proximity/shadow-trail.js
+  164:1  warning  Function 'normalizePayload' has a complexity of 24. Maximum allowed is 20  complexity
+  211:1  warning  Function 'transition' has a complexity of 40. Maximum allowed is 20        complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/antigravity-cli-bootstrap.js
+  73:32  warning  Arrow function has a complexity of 26. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/astra-review/scope.js
+  40:1  warning  Function 'defaultRunGit' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/claude-plugin-setup.js
+  213:1  warning  Function 'runClaude' has a complexity of 29. Maximum allowed is 20          complexity
+  592:1  warning  Function 'setupClaudePlugin' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/claude-scope-migration.js
+  327:1  warning  Function 'migrateClaudePluginScope' has a complexity of 30. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/codex-legacy-sync.js
+  299:1  warning  Function 'rollbackLegacyCodexSync' has a complexity of 30. Maximum allowed is 20   complexity
+  521:1  warning  Function 'uninstallLegacyCodexSync' has a complexity of 48. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/codex-plugin-setup.js
+  361:1  warning  Async function 'reconcileCodexPlugin' has a complexity of 25. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/context-profile-commands.js
+  13:1  warning  Function 'parse' has a complexity of 52. Maximum allowed is 20    complexity
+  87:1  warning  Function 'execute' has a complexity of 62. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/context-profile-interactive.js
+  69:1  warning  Function 'startInteractiveProfile' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/context-profile-launch.js
+  43:1  warning  Function 'launchTaskContext' has a complexity of 49. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/context-profile-native-executable.js
+  19:1  warning  Function 'resolveExecutable' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/context-profile-native.js
+   72:1  warning  Function 'inputs' has a complexity of 32. Maximum allowed is 20       complexity
+  177:1  warning  Function 'loadReceipt' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/context-profile-proposal.js
+  5:1  warning  Function 'proposeTaskContext' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/context-profile-store.js
+  118:1  warning  Function 'result' has a complexity of 24. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/context-routing-index.js
+  136:1  warning  Function 'readRoutingIndex' has a complexity of 28. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/context-selection.js
+  180:1  warning  Function 'validateTask' has a complexity of 27. Maximum allowed is 20        complexity
+  359:1  warning  Function 'resolveTaskContext' has a complexity of 78. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/control-pane/control-plane-view.js
+  159:1  warning  Function 'advisoryEvents' has a complexity of 21. Maximum allowed is 20         complexity
+  217:1  warning  Function 'buildControlPlaneView' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/control-pane/server.js
+  184:53  warning  Async arrow function has a complexity of 46. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/control-pane/state.js
+  468:1  warning  Function 'normalizeWorkItem' has a complexity of 21. Maximum allowed is 20               complexity
+  584:1  warning  Async function 'buildControlPaneSnapshot' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/coordination-inventory.js
+  250:17  warning  Blocks are nested too deeply (6). Maximum allowed is 5  max-depth
+
+/workspace/HammerSWE-Agents/scripts/lib/eval-harness/envelope.js
+  165:1  warning  Function 'validateEnvelope' has a complexity of 30. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/eval-harness/gate.js
+  200:1  warning  Function 'parseChildResult' has a complexity of 29. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/eval-harness/receipt.js
+  103:1  warning  Function 'verifyReceipt' has a complexity of 25. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/gateguard-change-profile.js
+  331:1  warning  Generator function 'words' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/gateguard-search-filters.js
+  216:1  warning  Function 'wildcardMatch' has a complexity of 24. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/gateguard-turn-scan.js
+  101:1  warning  Function 'scanCurrentTurn' has a complexity of 40. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/github-coordination/actions.js
+  46:1  warning  Function 'applyClaim' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/github-coordination/policy.js
+  50:1  warning  Function 'loadPolicy' has a complexity of 30. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install-manifests.js
+  607:1  warning  Function 'resolveInstallPlan' has a complexity of 44. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install-state.js
+  51:26  warning  Arrow function has a complexity of 63. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install-targets/antigravity-home.js
+  57:37  warning  Arrow function has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install-targets/antigravity-project.js
+  82:37  warning  Arrow function has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install/antigravity-legacy-migration.js
+  309:1  warning  Function 'cleanupLegacyAntigravityInstall' has a complexity of 26. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install/apply.js
+  514:1  warning  Function 'assertOpenCodeHookDeactivationReady' has a complexity of 45. Maximum allowed is 20  complexity
+  933:1  warning  Function 'applyInstallPlanLocked' has a complexity of 52. Maximum allowed is 20               complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install/claude-settings.js
+   71:1  warning  Function 'validateHookHandler' has a complexity of 25. Maximum allowed is 20  complexity
+  477:1  warning  Function 'mergeManagedHooks' has a complexity of 28. Maximum allowed is 20    complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install/content-transform.js
+  148:1  warning  Function 'transformInstallContent' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install/guarded-write.js
+  32:1  warning  Function 'writeFileNoFollow' has a complexity of 33. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install/ownership-guard.js
+  40:1  warning  Function 'prepareUserOwnedFileGuard' has a complexity of 30. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install/plan.js
+  284:1  warning  Function 'createManifestInstallPlan' has a complexity of 38. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/install/request.js
+   19:1  warning  Function 'parseInstallArgs' has a complexity of 42. Maximum allowed is 20         complexity
+  119:1  warning  Function 'normalizeInstallRequest' has a complexity of 55. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/multi-harness-setup.js
+  19:1  warning  Function 'normalizeGuidedInstallRequest' has a complexity of 24. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/plan-canvas/markdown.js
+  186:1  warning  Function 'renderMarkdown' has a complexity of 26. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/plan-canvas/server.js
+  439:3   warning  Async function 'handleApi' has a complexity of 88. Maximum allowed is 20  complexity
+  775:16  warning  Arrow function has a complexity of 25. Maximum allowed is 20              complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/project-detect.js
+  501:1  warning  Function 'detectProjectType' has a complexity of 25. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/resolve-ecc-root.js
+  73:1  warning  Function 'resolveEccRoot' has a complexity of 26. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/session-cost-snapshot.js
+  270:1  warning  Function 'writeSnapshotAtOffset' has too many parameters (7). Maximum allowed is 6  max-params
+
+/workspace/HammerSWE-Agents/scripts/lib/shell-split.js
+   44:1  warning  Function 'readWord' has a complexity of 26. Maximum allowed is 20            complexity
+  240:1  warning  Function 'splitShellSegments' has a complexity of 40. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/skill-evolution/tracker.js
+  46:1   warning  Function 'normalizeExecutionRecord' has a complexity of 29. Maximum allowed is 20  complexity
+  79:42  warning  Expected '!==' and instead saw '!='                                                eqeqeq
+
+/workspace/HammerSWE-Agents/scripts/lib/ui-canvas/feedback.js
+  108:1  warning  Function 'normalizeEdit' has a complexity of 36. Maximum allowed is 20  complexity
+  196:1  warning  Function 'summarizeEdit' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/lib/ui-canvas/server-routes.js
+  31:1  warning  Function 'requireLosslessReplay' has a complexity of 25. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/loop-status.js
+  401:1  warning  Function 'analyzeTranscript' has a complexity of 37. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/memory-mcp.mjs
+  365:5  warning  Async method 'handle' has a complexity of 53. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/observability-readiness.js
+  113:1  warning  Function 'buildChecks' has a complexity of 39. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/plan-canvas.js
+  300:1  warning  Async function 'cmdAwait' has a complexity of 26. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/platform-audit.js
+   66:1  warning  Function 'parseArgs' has a complexity of 28. Maximum allowed is 20       complexity
+  636:1  warning  Function 'renderMarkdown' has a complexity of 24. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/preview-pack-smoke.js
+  209:1  warning  Function 'buildReport' has a complexity of 26. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/profile.js
+  62:1  warning  Function 'parseArgs' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/qwen-adapt-agents.js
+  133:1  warning  Function 'adaptFrontmatter' has a complexity of 28. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/release-approval-gate.js
+  386:1  warning  Function 'buildReport' has a complexity of 37. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/release-video-suite.js
+  676:1  warning  Function 'validateVideoArtifact' has a complexity of 26. Maximum allowed is 20  complexity
+  858:1  warning  Function 'buildReport' has a complexity of 31. Maximum allowed is 20            complexity
+
+/workspace/HammerSWE-Agents/scripts/setup.js
+  404:1  warning  Async function 'main' has a complexity of 26. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/status.js
+   25:1  warning  Function 'parseArgs' has a complexity of 21. Maximum allowed is 20       complexity
+  287:1  warning  Function 'renderMarkdown' has a complexity of 31. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/scripts/work-items.js
+   69:1  warning  Function 'assignOption' has a complexity of 22. Maximum allowed is 20        complexity
+  390:1  warning  Function 'buildUpsertPayload' has a complexity of 41. Maximum allowed is 20  complexity
+  493:1  warning  Async function 'main' has a complexity of 32. Maximum allowed is 20          complexity
+
+/workspace/HammerSWE-Agents/skills/ck/commands/save.mjs
+  123:5  warning  'context' is never reassigned. Use 'const' instead  prefer-const
+
+/workspace/HammerSWE-Agents/skills/ck/commands/shared.mjs
+  117:7  warning  'match' is never reassigned. Use 'const' instead                            prefer-const
+  212:8  warning  Function 'renderContextMd' has a complexity of 28. Maximum allowed is 20    complexity
+  287:8  warning  Function 'renderBriefingBox' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/skills/ck/hooks/session-start.mjs
+  87:1  warning  Function 'main' has a complexity of 32. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/skills/council-multi-model/scripts/review-with-codex.js
+  181:1  warning  Function 'runReview' has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/skills/ito-baskets/scripts/ito-baskets.js
+  124:1  warning  Async function 'run' has a complexity of 32. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/skills/terminal-opener/scripts/open-terminal.js
+  88:1  warning  Function 'parseArgs' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/ci/gateguard-env-documented.test.js
+  72:1  warning  Function 'blankCommentsAndLiterals' has a complexity of 45. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/ci/issue-submission-guard-workflow.test.js
+  22:53  warning  Async arrow function has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/ci/scan-supply-chain-iocs.test.js
+  45:1  warning  Function 'run' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/ci/validate-workflow-security.test.js
+  45:1  warning  Function 'run' has a complexity of 28. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/ci/validators.test.js
+  259:1  warning  Function 'writeCatalogFixture' has a complexity of 22. Maximum allowed is 20  complexity
+  342:1  warning  Function 'runTests' has a complexity of 202. Maximum allowed is 20            complexity
+
+/workspace/HammerSWE-Agents/tests/fixtures/fake-claude-plugin.js
+  100:5  warning  'state' is never reassigned. Use 'const' instead  prefer-const
+
+/workspace/HammerSWE-Agents/tests/hooks/context-gate.test.js
+  70:1  warning  Function 'runTests' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/cost-tracker.test.js
+  113:1  warning  Function 'runTests' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/doc-file-warning.test.js
+  35:1  warning  Function 'runTests' has a complexity of 26. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/ecc-context-monitor.test.js
+  40:1  warning  Function 'runTests' has a complexity of 29. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/ecc-metrics-bridge.test.js
+  36:1  warning  Function 'runTests' has a complexity of 29. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/evaluate-session.test.js
+  85:1  warning  Function 'runTests' has a complexity of 29. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/gateguard-fact-force.test.js
+  846:1  warning  Function 'runTests' has a complexity of 286. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/governance-capture.test.js
+  27:1  warning  Async function 'runTests' has a complexity of 38. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/hook-flags.test.js
+  64:1  warning  Function 'runTests' has a complexity of 67. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/hooks.test.js
+  389:1  warning  Async function 'runTests' has a complexity of 270. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/mcp-health-check.test.js
+  202:1  warning  Async function 'runTests' has a complexity of 45. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/plugin-hook-bootstrap.test.js
+  73:1  warning  Function 'runTests' has a complexity of 35. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/posttooluse-dispatcher.test.js
+  98:1  warning  Function 'runTests' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/pre-bash-dev-server-block.test.js
+  54:1  warning  Function 'runTests' has a complexity of 67. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/session-activity-tracker.test.js
+  82:1  warning  Function 'runTests' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/hooks/suggest-compact.test.js
+  98:1  warning  Function 'runTests' has a complexity of 55. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/integration/hooks.test.js
+  127:11  warning  'timer' is never reassigned. Use 'const' instead                         prefer-const
+  192:9   warning  'timer' is never reassigned. Use 'const' instead                         prefer-const
+  285:1   warning  Async function 'runTests' has a complexity of 29. Maximum allowed is 20  complexity
+  990:84  warning  Async arrow function has a complexity of 28. Maximum allowed is 20       complexity
+
+/workspace/HammerSWE-Agents/tests/lib/agent-compress.test.js
+  26:1  warning  Function 'runTests' has a complexity of 31. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/agent-data-home.test.js
+  85:1  warning  Function 'runTests' has a complexity of 24. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/claude-settings.test.js
+  146:1  warning  Function 'runTests' has a complexity of 44. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/control-pane-contention.test.js
+  16:9  warning  'timer' is never reassigned. Use 'const' instead        prefer-const
+  80:9  warning  'unsubscribe' is never reassigned. Use 'const' instead  prefer-const
+
+/workspace/HammerSWE-Agents/tests/lib/control-plane-view-ui.test.js
+  196:11  warning  Async arrow function has a complexity of 21. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/helpers/state-store-worker.js
+  102:11  warning  'timer' is never reassigned. Use 'const' instead  prefer-const
+  122:13  warning  'timer' is never reassigned. Use 'const' instead  prefer-const
+
+/workspace/HammerSWE-Agents/tests/lib/inspection.test.js
+  45:1  warning  Async function 'runTests' has a complexity of 28. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/install-executor.test.js
+  188:1  warning  Function 'runTests' has a complexity of 31. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/install-lifecycle.test.js
+  334:1  warning  Function 'runTests' has a complexity of 76. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/install-manifests.test.js
+  69:1  warning  Function 'runTests' has a complexity of 48. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/install-request.test.js
+  24:1  warning  Function 'runTests' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/install-targets.test.js
+  35:1  warning  Function 'runTests' has a complexity of 64. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/opencode-hook-consent-safety.test.js
+  169:1  warning  Function 'runTests' has a complexity of 37. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/package-manager.test.js
+  76:1  warning  Function 'runTests' has a complexity of 126. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/plan-canvas-markdown.test.js
+  26:1  warning  Function 'runTests' has a complexity of 62. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/project-detect.test.js
+  57:1  warning  Function 'runTests' has a complexity of 45. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/resolve-ecc-root.test.js
+  76:1  warning  Function 'runTests' has a complexity of 37. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/selective-install.test.js
+  46:1  warning  Function 'runTests' has a complexity of 48. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/session-aliases.test.js
+  52:1  warning  Function 'runTests' has a complexity of 117. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/session-manager.test.js
+  40:1  warning  Function 'runTests' has a complexity of 186. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/skill-dashboard.test.js
+  59:1  warning  Function 'runTests' has a complexity of 35. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/skill-evolution.test.js
+  68:1  warning  Function 'runTests' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/state-store.test.js
+  320:1  warning  Async function 'runTests' has a complexity of 22. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/lib/utils.test.js
+  30:1  warning  Function 'runTests' has a complexity of 197. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/pi/pi-extension-adapter.test.js
+  99:1  warning  Function 'runHookRunner' has too many parameters (7). Maximum allowed is 6  max-params
+
+/workspace/HammerSWE-Agents/tests/scripts/claw.test.js
+  81:1  warning  Function 'runTests' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/scripts/codex-hooks.test.js
+  552:1  warning  Function 'runHermeticPythonPrePush' has a complexity of 35. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/scripts/dashboard-web.test.js
+  204:9  warning  'request' is never reassigned. Use 'const' instead  prefer-const
+
+/workspace/HammerSWE-Agents/tests/scripts/harness-audit.test.js
+  73:1  warning  Function 'runTests' has a complexity of 36. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/scripts/install-apply.test.js
+  107:1  warning  Function 'runTests' has a complexity of 57. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/scripts/loop-status.test.js
+  138:1  warning  Function 'runTests' has a complexity of 27. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/scripts/memory-mcp.test.js
+  74:1  warning  Async function 'withClient' has a complexity of 35. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/scripts/qwen-adapt-agents.test.js
+  60:1  warning  Function 'runTests' has a complexity of 23. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/scripts/setup-package-manager.test.js
+  50:1  warning  Function 'runTests' has a complexity of 36. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/scripts/skill-create-output.test.js
+  50:1  warning  Function 'runTests' has a complexity of 38. Maximum allowed is 20  complexity
+
+/workspace/HammerSWE-Agents/tests/scripts/sync-ecc-to-codex.test.js
+  19:7  warning  'bodyStart' is never reassigned. Use 'const' instead  prefer-const
+
+\u2716 219 problems (0 errors, 219 warnings)
+  0 errors and 8 warnings potentially fixable with the `--fix` option.
+
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

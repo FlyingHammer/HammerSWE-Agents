@@ -1,0 +1,57 @@
+\u2714 codex: full workflow with actual subprocess checks and explicit owner acceptance (852.555181ms)
+\u2714 claude: full workflow with actual subprocess checks and explicit owner acceptance (797.012461ms)
+\u2714 setup is project-local, repeatable, preserves settings, refuses conflicts and other edition (72.815605ms)
+\u2714 skip gates, wrong roles, wrong runtime, stale versions and concurrent active workers rejected (129.739185ms)
+\u2714 requirements content, missing decisions and self approval fail closed (235.52812ms)
+\u2714 requirements rejection routes BA and third failure blocks across recovery (515.193346ms)
+\u2714 interrupted dispatch must be explicitly released and old token cannot submit (163.395816ms)
+\u2714 plan requires design contracts, dependencies and exact input revisions (232.479997ms)
+\u2714 upstream source change invalidates all downstream approvals and preserves attempts (695.054124ms)
+\u2714 code content, new/deleted files and executable modes invalidate approval (2892.81818ms)
+\u2714 failed seeded behavior routes developer, repaired code needs new independent checks (1048.985323ms)
+\u2714 edited execution evidence and unverified coverage cannot approve (617.506445ms)
+\u2714 review routing cannot skip upstream owners and owner change request invalidates dependent gates (666.15381ms)
+\u2714 path escape, symlink, gitlink and policy drift rejected (110.756047ms)
+\u2714 CLI reports actual workflow state, rejects malformed operations and stays in chosen tool (284.802988ms)
+\u2714 synthetic check receipt cannot be injected through public mutation API (320.791184ms)
+\u2714 acceptance revalidates previously approved evidence and reopens changed code (694.133345ms)
+\u2714 low-severity findings need explicit disposition; consequential deferrals need owner decision (210.932304ms)
+\u2714 design finding returns planner; requirements finding from design returns BA (707.254936ms)
+\u2714 design and verification each block on third failure without resetting upstream counters (1635.37323ms)
+\u2714 unavailable and timed-out commands are recorded honestly and cannot pass verification (659.423756ms)
+\u2714 process termination lock is not stolen and history remains unchanged (301.717809ms)
+\u2714 code mutation during command execution invalidates receipt authority (489.358158ms)
+\u2714 open findings cannot disappear from a later clean review (270.437421ms)
+\u2714 approval on third review does not replenish exhausted gate after source change (376.956755ms)
+\u2714 executing checkout must match pinned policy source and complete source list (92.428906ms)
+\u2714 owner can resolve ordinary decision block but cannot reset exhausted review budget (124.875934ms)
+\u2714 prior high finding cannot be downgraded or retargeted to evade resolution (266.647997ms)
+\u2714 invalid persisted lifecycle state and impossible prerequisites fail closed (211.499366ms)
+\u2714 public API exposes no receipt injection primitive (0.194354ms)
+\u2714 ordinary block remains recoverable when upstream source changes during interruption (421.07999ms)
+\u2714 competing CLI processes cannot publish two updates against one task revision (257.464158ms)
+\u2714 symlinks containing missing in their names are rejected rather than treated as deletion (105.307515ms)
+\u2714 historical finding can be resolved when reviewed requirements replace its criterion (243.714035ms)
+\u2139 tests 34
+\u2139 suites 0
+\u2139 pass 34
+\u2139 fail 0
+\u2139 cancelled 0
+\u2139 skipped 0
+\u2139 todo 0
+\u2139 duration_ms 16860.207928
+------------------------|---------|----------|---------|---------|-------------------
+File                    | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s
+------------------------|---------|----------|---------|---------|-------------------
+All files               |   99.21 |    94.66 |     100 |   99.21 |
+ scripts                |    91.3 |    54.54 |     100 |    91.3 |
+  hammer-swe.js         |    91.3 |    54.54 |     100 |    91.3 | 16-17
+ scripts/lib/hammer-swe |   99.59 |    96.19 |     100 |   99.59 |
+  artifacts.js          |     100 |    93.33 |     100 |     100 | 27,53
+  contracts.js          |     100 |      100 |     100 |     100 |
+  evidence.js           |     100 |     92.3 |     100 |     100 | 17
+  index.js              |     100 |      100 |     100 |     100 |
+  lifecycle.js          |   98.13 |    95.65 |     100 |   98.13 | 33-34
+  setup.js              |     100 |      100 |     100 |     100 |
+  store.js              |     100 |    94.25 |     100 |     100 | 36,40,56
+------------------------|---------|----------|---------|---------|-------------------

@@ -1,0 +1,42 @@
+\u2714 codex: full workflow with actual subprocess checks and explicit owner acceptance (682.293156ms)
+\u2714 claude: full workflow with actual subprocess checks and explicit owner acceptance (786.227284ms)
+\u2714 setup is project-local, repeatable, preserves settings, refuses conflicts and other edition (76.238394ms)
+\u2714 skip gates, wrong roles, wrong runtime, stale versions and concurrent active workers rejected (120.716565ms)
+\u2714 requirements content, missing decisions and self approval fail closed (252.345749ms)
+\u2714 requirements rejection routes BA and third failure blocks across recovery (379.803144ms)
+\u2714 interrupted dispatch must be explicitly released and old token cannot submit (153.709957ms)
+\u2714 plan requires design contracts, dependencies and exact input revisions (259.101181ms)
+\u2714 upstream source change invalidates all downstream approvals and preserves attempts (649.170771ms)
+\u2714 code content, new/deleted files and executable modes invalidate approval (2622.152017ms)
+\u2714 failed seeded behavior routes developer, repaired code needs new independent checks (938.457899ms)
+\u2714 edited execution evidence and unverified coverage cannot approve (638.995479ms)
+\u2714 review routing cannot skip upstream owners and owner change request invalidates dependent gates (621.412405ms)
+\u2714 path escape, symlink, gitlink and policy drift rejected (97.736293ms)
+\u2714 CLI reports actual workflow state, rejects malformed operations and stays in chosen tool (305.159054ms)
+\u2714 synthetic check receipt cannot be injected through public mutation API (302.597831ms)
+\u2714 acceptance revalidates previously approved evidence and reopens changed code (562.411709ms)
+\u2714 low-severity findings need explicit disposition; consequential deferrals need owner decision (192.744115ms)
+\u2714 design finding returns planner; requirements finding from design returns BA (578.542323ms)
+\u2714 design and verification each block on third failure without resetting upstream counters (1319.52832ms)
+\u2714 unavailable and timed-out commands are recorded honestly and cannot pass verification (627.859689ms)
+\u2714 process termination lock is not stolen and history remains unchanged (300.320132ms)
+\u2714 code mutation during command execution invalidates receipt authority (358.289376ms)
+\u2714 open findings cannot disappear from a later clean review (321.803308ms)
+\u2714 approval on third review does not replenish exhausted gate after source change (428.972776ms)
+\u2714 executing checkout must match pinned policy source and complete source list (122.373601ms)
+\u2714 owner can resolve ordinary decision block but cannot reset exhausted review budget (120.526846ms)
+\u2714 prior high finding cannot be downgraded or retargeted to evade resolution (246.852205ms)
+\u2714 invalid persisted lifecycle state and impossible prerequisites fail closed (189.184992ms)
+\u2714 public API exposes no receipt injection primitive (0.148373ms)
+\u2714 ordinary block remains recoverable when upstream source changes during interruption (380.803786ms)
+\u2714 competing CLI processes cannot publish two updates against one task revision (211.758998ms)
+\u2714 symlinks containing missing in their names are rejected rather than treated as deletion (66.844327ms)
+\u2714 historical finding can be resolved when reviewed requirements replace its criterion (294.592626ms)
+\u2139 tests 34
+\u2139 suites 0
+\u2139 pass 34
+\u2139 fail 0
+\u2139 cancelled 0
+\u2139 skipped 0
+\u2139 todo 0
+\u2139 duration_ms 15295.031124

@@ -1,0 +1,31 @@
+{
+  "goals": [
+    "Return n+1 for integer input"
+  ],
+  "scope": [
+    "Existing product.js CommonJS function; positive, zero and negative inputs whose input/result are JavaScript safe integers",
+    "Deterministic without file/network side effects"
+  ],
+  "exclusions": [
+    "Fraction/nonnumeric/out-of-safe-range input validation",
+    "DFS, UI, integrations, merge/deploy"
+  ],
+  "assumptions": [
+    "JavaScript Number and existing CommonJS interface",
+    "Main persists all writes"
+  ],
+  "evidence": [
+    "Task LIVE1 user goal, installed native entrypoint and pinned intent-driven-development definition",
+    "Actual author context /root/pilot_author returned the requirements"
+  ],
+  "openDecisions": [],
+  "criteria": [
+    {
+      "id": "AC1",
+      "given": "Input n and n+1 are safe integers, examples 1, 0, -1",
+      "when": "The exported product.js function is called with n",
+      "then": "Returns exactly n+1: 1→2, 0→1, -1→0 deterministically without external side effects",
+      "verification": "Actual Node assertions for all three examples; developer and independent reviewer receipts and code inspection"
+    }
+  ]
+}

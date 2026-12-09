@@ -1,0 +1,56 @@
+{
+  "requirements": "8a6ea1aefe2f6ed822b1772075afb680e610dd3c54f64132636b40fb55657bb8",
+  "design": "ac170c1f25613bff8f216fa3662498cccf5083cc444a6f9b359eff304b125b08",
+  "tasks": [
+    {
+      "id": "P1",
+      "criteria": [
+        "AC1"
+      ],
+      "files": [
+        "product.test.js"
+      ],
+      "dependencies": [],
+      "verification": "Write Node positive zero negative repeat/boundary tests; execute existing identity function and retain actual RED failure"
+    },
+    {
+      "id": "P2",
+      "criteria": [
+        "AC1"
+      ],
+      "files": [
+        "product.js"
+      ],
+      "dependencies": [
+        "P1"
+      ],
+      "verification": "Smallest direct n+1 function; inspect absence of side effects/imports/mutable state"
+    },
+    {
+      "id": "P3",
+      "criteria": [
+        "AC1"
+      ],
+      "files": [
+        "product.js",
+        "product.test.js"
+      ],
+      "dependencies": [
+        "P2"
+      ],
+      "verification": "Execute GREEN developer receipt, submit exact code, fresh native reviewer independently tests and inspects"
+    }
+  ],
+  "testStrategy": [
+    "Node built-in public-interface RED/GREEN tests",
+    "Required positive zero negative plus boundaries/repeated calls",
+    "Independent actual checks and inspection of complete arithmetic rule/side effects",
+    "Historical RED failures do not support final AC coverage",
+    "Passing verification awaits real fixture owner acceptance; no merge/deploy"
+  ],
+  "risks": [
+    "Safe-integer input/result domain only",
+    "Examples are not exhaustive; inspect direct arithmetic implementation",
+    "Changed code/tests invalidate evidence"
+  ]
+}

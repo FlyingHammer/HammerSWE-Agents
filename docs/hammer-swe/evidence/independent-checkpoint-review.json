@@ -1,0 +1,49 @@
+{
+  "reviewerContext": "/root/checkpoint_review",
+  "authorContext": "/root",
+  "verdict": "approved",
+  "savedDesignAndPlan": "approved first after checkpoint; exact hashes unchanged",
+  "checks": {
+    "targetedTests": {
+      "passed": 34,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 13.98
+    },
+    "targetedESLint": "passed"
+  },
+  "findings": [
+    {
+      "id": "CHECKPOINT-1",
+      "severity": "high",
+      "scenario": "missing-symlink error misclassified as deleted file",
+      "resolution": "Explicit guarded path component null stat; arbitrary error text never determines identity",
+      "disposition": "resolved"
+    },
+    {
+      "id": "CHECKPOINT-2",
+      "severity": "medium",
+      "scenario": "Retired criterion prevents disposition of historical finding",
+      "resolution": "Explicit historical disposition preserves original identity and severity; new/open findings require current AC",
+      "disposition": "resolved"
+    }
+  ],
+  "reviewedHashes": {
+    "scripts/hammer-swe.js": "70893ea4e16308d629565cc6fcacb922e68057e09730e378478dff53e8f35c99",
+    "scripts/lib/hammer-swe/index.js": "c90b76ce78fa4a853abcf8f71318a6f20bd7e419457900b0ea08dbe229c8fbe8",
+    "scripts/lib/hammer-swe/store.js": "25168d57b27ea0bab092dbe14f79ec780716672da202b6090a172955b4141fdb",
+    "scripts/lib/hammer-swe/evidence.js": "a6b322359774b2f31c43a7d721793029afdf991d101b9b33e160dcd8cb067f29",
+    "scripts/lib/hammer-swe/contracts.js": "61e28efd71b9864da6d8552bae56ed4d77cbfe51616793b6bf0f3a62324f415d",
+    "scripts/lib/hammer-swe/artifacts.js": "159ff8873d0c04a91a4f2c4ab230f5afb05d66713b71f13fbb45d30ecde8a200",
+    "scripts/lib/hammer-swe/setup.js": "2331a23a787444020ffbc7163da99550906025a1f69df41948874eeb43b1b089",
+    "scripts/lib/hammer-swe/lifecycle.js": "d3908ed2f29a0bfb7d2814f650ef9f603b695c14fb0976ccfd7bc0861f31c39d",
+    "skills/hammer-swe/SKILL.md": "2d8f5925521ecf312850266d16400c21fdd7fccdd17e2cb3389cc28e386c7b87",
+    "tests/lib/hammer-swe.test.js": "62ec87ebebbf60d262b94056cefae3c1daabef3eacb0cfa12d34606ad94c8698",
+    "docs/hammer-swe/design.md": "91d896b4cff3ca64b0a9a8171f75cb46fcb1c50b6be4ca6392f7f9e05ad381b5",
+    "docs/hammer-swe/implementation-plan.md": "e301d7994f43fc78725e67d90ee25b0c995a9c2a09b1fb7885d406968a5ff1f6"
+  },
+  "limits": [
+    "Cooperative local identity, not cryptographic authentication",
+    "Runtime demonstrations and owner acceptance recorded separately"
+  ]
+}

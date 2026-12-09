@@ -1,0 +1,78 @@
+{
+  "mode": "Live Codex-host native contexts; standalone Codex CLI did not initialize",
+  "project": "/tmp/hammer-live-codex-final",
+  "stage": "user_acceptance",
+  "ownerAcceptance": "not_given",
+  "actors": [
+    "/root/pilot_author"
+  ],
+  "reviewerContexts": [
+    "/root/pilot_requirements_review",
+    "/root/pilot_design_review",
+    "/root/pilot_fault_review",
+    "/root/pilot_repair_review"
+  ],
+  "gateAttempts": {
+    "plan_review": 1,
+    "requirements_review": 1,
+    "verification": 2
+  },
+  "codeVersion": 2,
+  "checks": [
+    {
+      "id": "841a1b2d-f1fb-434d-846f-aa3e741ebb73",
+      "context": "/root/pilot_author",
+      "outcome": "fail",
+      "exitStatus": 1,
+      "signature": {
+        "code": "e45dcea97d463729b359a3d93f64dbcdef47314e0d492195bf46db563c9e7352",
+        "design": "ac170c1f25613bff8f216fa3662498cccf5083cc444a6f9b359eff304b125b08",
+        "plan": "c259e61d88bb9f5f910285243f141b7d1a1c69f9d78929c386181a6312248fa6",
+        "requirements": "8a6ea1aefe2f6ed822b1772075afb680e610dd3c54f64132636b40fb55657bb8"
+      },
+      "result": ".hammer/work/LIVE1/evidence/841a1b2d-f1fb-434d-846f-aa3e741ebb73.txt"
+    },
+    {
+      "id": "6a244365-ba00-4cb1-8159-2a1825aa6c3f",
+      "context": "/root/pilot_fault_review",
+      "outcome": "fail",
+      "exitStatus": 1,
+      "signature": {
+        "code": "e45dcea97d463729b359a3d93f64dbcdef47314e0d492195bf46db563c9e7352",
+        "design": "ac170c1f25613bff8f216fa3662498cccf5083cc444a6f9b359eff304b125b08",
+        "plan": "c259e61d88bb9f5f910285243f141b7d1a1c69f9d78929c386181a6312248fa6",
+        "requirements": "8a6ea1aefe2f6ed822b1772075afb680e610dd3c54f64132636b40fb55657bb8"
+      },
+      "result": ".hammer/work/LIVE1/evidence/6a244365-ba00-4cb1-8159-2a1825aa6c3f.txt"
+    },
+    {
+      "id": "0c5b0170-17ca-443b-8f2c-86c548c0e1d9",
+      "context": "/root/pilot_author",
+      "outcome": "pass",
+      "exitStatus": 0,
+      "signature": {
+        "code": "07c1b323959a30c3c8496f064b657d921e2e1a2dac1e93b7392032a8a3a9564a",
+        "design": "ac170c1f25613bff8f216fa3662498cccf5083cc444a6f9b359eff304b125b08",
+        "plan": "c259e61d88bb9f5f910285243f141b7d1a1c69f9d78929c386181a6312248fa6",
+        "requirements": "8a6ea1aefe2f6ed822b1772075afb680e610dd3c54f64132636b40fb55657bb8"
+      },
+      "result": ".hammer/work/LIVE1/evidence/0c5b0170-17ca-443b-8f2c-86c548c0e1d9.txt"
+    },
+    {
+      "id": "06a39b4b-3f4c-4513-838c-cbe4339c3dff",
+      "context": "/root/pilot_repair_review",
+      "outcome": "pass",
+      "exitStatus": 0,
+      "signature": {
+        "code": "07c1b323959a30c3c8496f064b657d921e2e1a2dac1e93b7392032a8a3a9564a",
+        "design": "ac170c1f25613bff8f216fa3662498cccf5083cc444a6f9b359eff304b125b08",
+        "plan": "c259e61d88bb9f5f910285243f141b7d1a1c69f9d78929c386181a6312248fa6",
+        "requirements": "8a6ea1aefe2f6ed822b1772075afb680e610dd3c54f64132636b40fb55657bb8"
+      },
+      "result": ".hammer/work/LIVE1/evidence/06a39b4b-3f4c-4513-838c-cbe4339c3dff.txt"
+    }
+  ],
+  "preservedCheckpoint": "/tmp/hammer-live-codex holds earlier interrupted executor policy; no silent active-policy update",
+  "documentReviewReuse": "Requirements/design/plan bytes and independent native reviews were reused deliberately after exact hash verification in the corrected disposable fixture; code verification uses fresh contexts.",
+  "archiveNote": "Captured evidence snapshot, not a relocated runnable configured project; repository/config source paths intentionally preserve actual execution locations."
+}

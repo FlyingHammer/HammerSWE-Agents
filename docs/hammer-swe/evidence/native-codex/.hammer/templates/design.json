@@ -1,0 +1,9 @@
+{
+  "requirements": "SHA256_OF_EXACT_REQUIREMENTS_SOURCE_BYTES",
+  "coverage": ["AC1"],
+  "components": ["Component responsibility and boundary"],
+  "interfaces": ["Input, output, errors and data contract"],
+  "dataFlows": ["Input through components to output"],
+  "decisions": ["Selected approach versus viable alternative with meaningful tradeoff"],
+  "nonfunctional": ["Security, reliability, performance and testability expectations"]
+}

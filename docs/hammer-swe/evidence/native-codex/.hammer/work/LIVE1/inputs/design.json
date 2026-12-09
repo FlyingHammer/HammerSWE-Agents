@@ -1,0 +1,33 @@
+{
+  "requirements": "8a6ea1aefe2f6ed822b1772075afb680e610dd3c54f64132636b40fb55657bb8",
+  "coverage": [
+    "AC1"
+  ],
+  "components": [
+    "product.js remains sole production component, exporting one CommonJS increment function",
+    "product.test.js uses built-in Node test runner and strict public-interface assertions"
+  ],
+  "interfaces": [
+    "Input JavaScript Number n with n and n+1 safe integers; output Number n+1",
+    "Preserve synchronous callable require('./product.js') export; no wrapper or dependency",
+    "Invalid/noninteger/out-of-range inputs remain unspecified"
+  ],
+  "dataFlows": [
+    "Caller n → direct arithmetic n+1 → synchronous return",
+    "No persistent state, file, network, logging or other external operation",
+    "Public tests cover positive, zero, negative, safe boundaries and repeated calls"
+  ],
+  "decisions": [
+    "Extend existing pure calculation instead of class/service/module: additional boundaries provide no required capability",
+    "Direct addition instead of state/caching: deterministic input-dependent output",
+    "Node built-in runner instead of third-party test framework: no dependency installation",
+    "Keep validation out of scope rather than invent errors/business rules"
+  ],
+  "nonfunctional": [
+    "Stateless deterministic repeated results",
+    "No product imports or external side effects; independently inspect",
+    "Constant time/space, no invented throughput target",
+    "Retain CommonJS compatibility",
+    "Developer and independent reviewer execute actual public-interface tests bound to code identity"
+  ]
+}

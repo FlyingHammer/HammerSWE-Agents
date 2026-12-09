@@ -1,0 +1,175 @@
+ECC_TEST_PLAN {"jobs":1,"files":["lib/context-profile-store.test.js","lib/hammer-swe.test.js","scripts/ecc.test.js","scripts/install-plan.test.js","scripts/npm-publish-surface.test.js"]}
+\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557
+\u2551           ECC - Test Suite                               \u2551
+\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d
+
+Only patterns: lib/context-profile-store.test.js, lib/hammer-swe.test.js, scripts/npm-publish-surface.test.js, scripts/ecc.test.js, scripts/install-plan.test.js
+
+
+\u2501\u2501\u2501 Running lib/context-profile-store.test.js \u2501\u2501\u2501
+\u2714 managed path decomposition preserves Windows drive and UNC roots (19.772537ms)
+\u2714 preview is deterministic and does not create a state root (136.604627ms)
+\u2714 Full to Lean to Full rollback keeps exact generations and increments revisions (109.333086ms)
+\u2714 same selection is a verified no-op and stale revision or preview digest fails (54.17082ms)
+\u2714 source changes after preview fail before any managed write (9.279319ms)
+\u2714 state survives source removal and bundled bytes are preserved (34.136497ms)
+\u2714 arbitrary existing directories, unsupported targets, and external carriers are refused (8.144916ms)
+\u2714 managed modified files block status, apply, and rollback (74.418325ms)
+\u2714 managed extra files block status, apply, and rollback (76.316088ms)
+\u2714 managed symlink files block status, apply, and rollback (106.769087ms)
+\u2714 managed hardlink files block status, apply, and rollback (71.051827ms)
+\u2714 symlink state roots and ancestors fail without touching their targets (1.766555ms)
+\u2714 file symlink rejection is mandatory even without native symlink privileges (29.965195ms)
+\u2714 live lock blocks concurrent writers without changing current selection (75.175827ms)
+\u2714 interruption at prepared is recoverable and recovery is idempotent (87.317073ms)
+\u2714 interruption at file-written is recoverable and recovery is idempotent (88.443552ms)
+\u2714 interruption at generation-published is recoverable and recovery is idempotent (79.95027ms)
+\u2714 interruption at receipt-published is recoverable and recovery is idempotent (81.274938ms)
+\u2714 interruption at state-published is recoverable and recovery is idempotent (86.21486ms)
+\u2714 changed interrupted generation fails recovery and preserves user bytes (14.58342ms)
+\u2714 receipt-bound selectors and mode survive status and rollback (82.321066ms)
+\u2714 an explicit pin is persisted even when Full already selects that skill (53.254908ms)
+\u2714 source drift during copying retains an abortable transaction (22.039298ms)
+\u2714 receipt or state tampering is refused before configuration changes (30.472668ms)
+\u2714 process death at prepared leaves a dead lock that recovery reclaims (297.445437ms)
+\u2714 process death at file-written leaves a dead lock that recovery reclaims (221.79928ms)
+\u2714 process death at generation-published leaves a dead lock that recovery reclaims (244.22518ms)
+\u2714 process death at receipt-published leaves a dead lock that recovery reclaims (297.125124ms)
+\u2714 process death at state-published leaves a dead lock that recovery reclaims (321.053069ms)
+\u2714 recovery preserves a live lock (29.472155ms)
+\u2714 recovery preserves a foreign-host lock (29.852239ms)
+\u2139 tests 31
+\u2139 suites 0
+\u2139 pass 31
+\u2139 fail 0
+\u2139 cancelled 0
+\u2139 skipped 0
+\u2139 todo 0
+\u2139 duration_ms 2884.233177
+
+ECC_TEST_FILE {"file":"lib/context-profile-store.test.js","phase":"serial","attemptedAt":"2026-12-09T21:03:46.242Z","completedAt":"2026-12-09T21:03:49.173Z","durationMs":2931.255676,"exitCode":0,"signal":null,"error":null,"outcome":"passed"}
+
+\u2501\u2501\u2501 Running lib/hammer-swe.test.js \u2501\u2501\u2501
+\u2714 codex: full workflow with actual subprocess checks and explicit owner acceptance (652.902679ms)
+\u2714 claude: full workflow with actual subprocess checks and explicit owner acceptance (580.367544ms)
+\u2714 setup is project-local, repeatable, preserves settings, refuses conflicts and other edition (56.313964ms)
+\u2714 skip gates, wrong roles, wrong runtime, stale versions and concurrent active workers rejected (103.370797ms)
+\u2714 requirements content, missing decisions and self approval fail closed (235.196865ms)
+\u2714 requirements rejection routes BA and third failure blocks across recovery (347.079155ms)
+\u2714 interrupted dispatch must be explicitly released and old token cannot submit (120.761996ms)
+\u2714 plan requires design contracts, dependencies and exact input revisions (181.245764ms)
+\u2714 upstream source change invalidates all downstream approvals and preserves attempts (489.300775ms)
+\u2714 code content, new/deleted files and executable modes invalidate approval (2470.683693ms)
+\u2714 failed seeded behavior routes developer, repaired code needs new independent checks (846.818237ms)
+\u2714 edited execution evidence and unverified coverage cannot approve (519.625273ms)
+\u2714 review routing cannot skip upstream owners and owner change request invalidates dependent gates (500.281045ms)
+\u2714 path escape, symlink, gitlink and policy drift rejected (77.73872ms)
+\u2714 CLI reports actual workflow state, rejects malformed operations and stays in chosen tool (190.298467ms)
+\u2714 synthetic check receipt cannot be injected through public mutation API (282.756436ms)
+\u2714 acceptance revalidates previously approved evidence and reopens changed code (521.868822ms)
+\u2714 low-severity findings need explicit disposition; consequential deferrals need owner decision (167.73578ms)
+\u2714 design finding returns planner; requirements finding from design returns BA (543.581533ms)
+\u2714 design and verification each block on third failure without resetting upstream counters (1171.34897ms)
+\u2714 unavailable and timed-out commands are recorded honestly and cannot pass verification (495.907283ms)
+\u2714 process termination lock is not stolen and history remains unchanged (289.918369ms)
+\u2714 code mutation during command execution invalidates receipt authority (296.170558ms)
+\u2714 open findings cannot disappear from a later clean review (237.099412ms)
+\u2714 approval on third review does not replenish exhausted gate after source change (348.175526ms)
+\u2714 executing checkout must match pinned policy source and complete source list (72.827091ms)
+\u2714 owner can resolve ordinary decision block but cannot reset exhausted review budget (104.8269ms)
+\u2714 prior high finding cannot be downgraded or retargeted to evade resolution (199.689064ms)
+\u2714 invalid persisted lifecycle state and impossible prerequisites fail closed (150.601824ms)
+\u2714 public API exposes no receipt injection primitive (0.130046ms)
+\u2714 ordinary block remains recoverable when upstream source changes during interruption (320.319918ms)
+\u2714 competing CLI processes cannot publish two updates against one task revision (181.11503ms)
+\u2714 symlinks containing missing in their names are rejected rather than treated as deletion (48.424439ms)
+\u2714 historical finding can be resolved when reviewed requirements replace its criterion (228.344108ms)
+\u2139 tests 34
+\u2139 suites 0
+\u2139 pass 34
+\u2139 fail 0
+\u2139 cancelled 0
+\u2139 skipped 0
+\u2139 todo 0
+\u2139 duration_ms 13039.814745
+
+ECC_TEST_FILE {"file":"lib/hammer-swe.test.js","phase":"serial","attemptedAt":"2026-12-09T21:03:49.174Z","completedAt":"2026-12-09T21:04:02.297Z","durationMs":13122.415680999999,"exitCode":0,"signal":null,"error":null,"outcome":"passed"}
+
+\u2501\u2501\u2501 Running scripts/ecc.test.js \u2501\u2501\u2501
+
+=== Testing ecc.js ===
+
+  \u2713 shows top-level help
+  \u2713 delegates explicit install command
+  \u2713 routes implicit top-level args to install
+  \u2713 delegates plan command
+  \u2713 delegates catalog command
+  \u2713 delegates consult command
+  \u2713 supports help for the control-pane subcommand
+  \u2713 delegates lifecycle commands
+  \u2713 keeps uninstall read-only when global --dry-run precedes the command
+  \u2713 delegates auto-update command
+  \u2713 delegates session-inspect command
+  \u2713 delegates loop-status command
+  \u2713 supports help for a subcommand
+  \u2713 delegates feedback command
+  \u2713 supports help for the auto-update subcommand
+  \u2713 supports help for the catalog subcommand
+  \u2713 supports help for the consult subcommand
+  \u2713 supports help for the work-items subcommand
+  \u2713 supports help for the platform-audit subcommand
+  \u2713 supports help for the security-ioc-scan subcommand
+  \u2713 delegates security-ioc-scan command
+  \u2713 fails on unknown commands instead of treating them as installs
+  \u2713 fails on unknown help subcommands
+
+Results: Passed: 23, Failed: 0
+
+ECC_TEST_FILE {"file":"scripts/ecc.test.js","phase":"serial","attemptedAt":"2026-12-09T21:04:02.297Z","completedAt":"2026-12-09T21:04:04.870Z","durationMs":2573.3410910000002,"exitCode":0,"signal":null,"error":null,"outcome":"passed"}
+
+\u2501\u2501\u2501 Running scripts/install-plan.test.js \u2501\u2501\u2501
+
+=== Testing install-plan.js ===
+
+  \u2713 shows help with no arguments
+  \u2713 lists install profiles
+  \u2713 lists install modules
+  \u2713 lists install components
+  \u2713 prints a filtered install plan for a profile and target
+  \u2713 emits JSON for explicit module resolution
+  \u2713 emits JSON for --skills without pulling parent module
+  \u2713 resolves Mistral Vibe preview paths from the caller project
+  \u2713 loads planning intent from ecc-install.json
+  \u2713 config component selections produce the same operations as CLI flags
+  \u2713 auto-detects planning intent from project ecc-install.json
+  \u2713 fails on unknown arguments
+  \u2713 fails on invalid install target
+
+Results: Passed: 13, Failed: 0
+
+ECC_TEST_FILE {"file":"scripts/install-plan.test.js","phase":"serial","attemptedAt":"2026-12-09T21:04:04.871Z","completedAt":"2026-12-09T21:04:05.930Z","durationMs":1058.9169020000008,"exitCode":0,"signal":null,"error":null,"outcome":"passed"}
+
+\u2501\u2501\u2501 Running scripts/npm-publish-surface.test.js \u2501\u2501\u2501
+
+=== Testing npm publish surface ===
+
+  \u2713 package.json files align to the module graph and explicit runtime allowlist
+  \u2713 every scripts/*.js a published command invokes is on the publish surface
+  \u2713 npm pack --ignore-scripts publishes the reduced runtime surface (prepack not tested)
+
+Passed: 3
+Failed: 0
+
+ECC_TEST_FILE {"file":"scripts/npm-publish-surface.test.js","phase":"serial","attemptedAt":"2026-12-09T21:04:05.930Z","completedAt":"2026-12-09T21:04:13.294Z","durationMs":7364.520793,"exitCode":0,"signal":null,"error":null,"outcome":"passed"}
+ECC_TEST_COMPLETE {"counts":{"planned":5,"attempted":5,"completed":5,"passed":5,"failed":0},"integrity":{"ok":true,"errors":[]}}
+
+\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557
+\u2551                     Final Results                        \u2551
+\u2560\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2563
+\u2551  Total Tests:   39                                       \u2551
+\u2551  Passed:        39  \u2713                                    \u2551
+\u2551  Failed:         0                                       \u2551
+\u2551  Files: 5 passed, 0 failed                               \u2551
+\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d
+
+Passed: 39, Failed: 0

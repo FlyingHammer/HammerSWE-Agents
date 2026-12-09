@@ -1,0 +1,7 @@
+{
+  "requirements": "SHA256_OF_EXACT_REQUIREMENTS_SOURCE_BYTES",
+  "design": "SHA256_OF_EXACT_DESIGN_SOURCE_BYTES",
+  "tasks": [{"id":"P1","criteria":["AC1"],"files":["src/product.js"],"dependencies":[],"verification":"Concrete test and expected result"}],
+  "testStrategy": ["Acceptance, integration and failure-path checks appropriate to this project"],
+  "risks": []
+}

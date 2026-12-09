@@ -1,7 +1,7 @@
 {
   "coverage": {
-    "skills": 328,
-    "withTriggers": 43
+    "skills": 329,
+    "withTriggers": 44
   },
   "generatedAt": "2026-10-30T00:01:34.569Z",
   "id": "skill-triggers@1",
@@ -10,7 +10,7 @@
     "id": "hand-seeded",
     "source": "manual-curation-pending-regeneration"
   },
-  "registryDigest": "e1ae66afd0ca1437da7cb799d413a74a8f5171f285074c9de8bbe2630dc02265",
+  "registryDigest": "f5df601952d3e381de884ddf6586d97c0fd4da67addc71f5955e25d8c9b6ef26",
   "schemaVersion": 1,
   "triggers": {
     "skill:agent-runtime-gateway-smoke-test": [
@@ -386,7 +386,12 @@
       "check the design on mobile and desktop",
       "approve the ui before you implement it",
       "lovable style visual editing"
+    ],
+    "skill:hammer-swe": [
+      "run hammer swe team",
+      "review requirements design implementation",
+      "resume hammer swe task"
     ]
   },
-  "triggersDigest": "b00be40af04a07aec545fb55cd23ca3fce77d0613ca392a3177bbc2f0238fc9c"
+  "triggersDigest": "21b6beb20ef076404c4aec294fd0f2ca7db5e32ade072adbdd3eddb1494e00f1"
 }
