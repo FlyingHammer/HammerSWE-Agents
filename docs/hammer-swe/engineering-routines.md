@@ -17,7 +17,7 @@ Example request:
 
 Example request for the second routine:
 
-> Use Hammer SWE and Engineering Routines: Explanatory Artifact. For the approved import architecture change, produce one small data-flow diagram with source anchors, decisions, and verification limitations. Do not add a new runtime dependency for the diagram.
+> Use Hammer SWE and Engineering Routines: Explanatory Artifact. For the approved import architecture change, create a visual explainer with a takeaway headline, a labeled data-flow diagram, and source anchors, decisions, and verification limitations. Do not add a new runtime dependency.
 
 Select only the routine that helps the current task. A small typo, copy change, or localized bug with obvious behavior normally needs existing tests and a clear PR summary, not a benchmark campaign or new explanatory file. If both routines apply, put the measurements in the same acceptance package rather than creating duplicate reports. Use existing `skills/benchmark-optimization-loop/SKILL.md` and `skills/code-tour/SKILL.md` where available; neither is a prerequisite for this guide.
 
@@ -47,7 +47,15 @@ Include in the existing PR and evidence package: frozen revision/fixture/environ
 
 **Trigger:** a substantial feature, architecture, cross-component integration, consequential model/algorithm change or complicated root-cause fix where the owner/reviewer needs to understand how it works. Scope it to the affected paths, not the whole system.
 
-Plan a single small artifact alongside the task's existing evidence. Prefer the smallest format that clarifies the system: Markdown with a sequence/data-flow diagram, a code tour with verified source anchors, or a self-contained interactive HTML explanation. Use existing project docs conventions. Choose HTML only if interaction conveys something a diagram cannot; keep it local, accessible, and free of external calls, credentials, tracking or new application dependencies. Video is optional only when explicitly requested. Do not modify production UI to deliver an explanation.
+Plan one **visual-first artifact** alongside the task's existing evidence. For complex explanations, default to a self-contained HTML visual explainer or equivalent project-native visual artifact. A simple concept can use one clear, lightweight diagram. Markdown or code-tour links provide supporting detail, not a substitute for the visual explanation.
+
+### Visual design
+
+- Lead with a prominent takeaway headline and one or two sentences of context. Make the central visual the focus: a labeled process/architecture flow for a system or a chart appropriate to the available evidence for measurements.
+- For measurable research, show baseline versus candidate or distributions and relevant summary values where the evidence supports them. Label units, cases, periods, axes, legends and sample counts; distinguish measured observations from illustrative or unavailable data. Do not manufacture observations or use decorative charts.
+- Use a clear visual hierarchy, legible type, spacing and accessible contrast. Do not rely on color alone. Include meaningful labels or text alternatives for visuals and make layouts responsive on mobile.
+- Offer hover or tap details, or expandable sections, only where inspection adds understanding (such as observation details, metric definitions or linked evidence). Ensure the same information is reachable with keyboard and touch; avoid essential hover-only content and gratuitous animations.
+- Keep supporting explanation concise, with verified source anchors and relevant evidence links. Keep HTML local/self-contained, accessible and free of external calls, credentials, tracking or new application dependencies. Video is optional only when explicitly requested. Do not modify production UI to deliver an explanation.
 
 The artifact should answer:
 
@@ -65,7 +73,7 @@ Before including a complex change in the acceptance package, an independent revi
 
 - [ ] Trace the real entry point and each diagram flow or cited code anchor at the stated revision; identify missing branches, invalid assumptions, or mismatched names.
 - [ ] Check the artifact describes implemented behavior and decisions accurately, not merely the plan; distinguish hypothetical examples from measured results.
-- [ ] Verify linked evidence and the affected entry-point regression tests; cite concrete command results or mark not verified. Open/render the artifact as the intended reader will use it and test interactive controls where present.
+- [ ] Verify linked evidence and the affected entry-point regression tests; cite concrete command results or mark not verified. Open/render the artifact on desktop and mobile; check visual hierarchy, contrast, labels, data/units, source anchors and equivalent keyboard/touch interaction where present.
 - [ ] Check the stated limitations, rollback route and sanitized data; flag stale anchors, broken links, external calls and hidden sensitive content.
 - [ ] Record findings and dispositions in the existing review ledger. The author is not their own independent reviewer; if fresh reviewer context or rendering is unavailable, say so and keep that criterion unverified.
 
