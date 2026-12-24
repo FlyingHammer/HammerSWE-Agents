@@ -43,6 +43,10 @@ Use the installed tool's actual version, not an invented compatibility label. Se
 
 The skill is a native discovery entrypoint, not a custom privileged agent launcher. Invoke `/hammer-swe` inside the selected tool, supplying the product goal, target repo, scope constraints and materials. The installed shared skill tells the native main session how to dispatch existing capabilities, persist contracts and call the validator. It inherits the selected model and host permissions. At most three workers may run; sequential dispatch is the default. No other runtime is required or invoked. Native skill discovery and actual effective permissions still depend on the installed tool and trusted-project settings; inspect those without overwriting user settings.
 
+## Engineering routines
+
+For performance-sensitive work or complex technical changes, apply the [engineering routines](engineering-routines.md) as explicit task materials in either native edition. They provide bounded benchmark-led optimization and concise, source-grounded explanations with independent verification. Invoke them only when relevant; they supplement the existing gates without updating the pinned skill or installer, scheduling execution, or authorizing release. Simple fixes use the usual checks and PR summary.
+
 ## Files and policy
 
 ```text
