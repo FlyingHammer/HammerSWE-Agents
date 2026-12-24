@@ -15,6 +15,8 @@ Example request:
 
 > Use Hammer SWE and Engineering Routines: Performance Optimization. Investigate the local import preview on a frozen synthetic dataset. Establish p90 latency and propose a measurable target before changing behavior. Preserve the import results, validation rules, and test coverage. Open a PR with before/after evidence and a rollback plan; do not merge or deploy.
 
+Example request for the second routine:
+
 > Use Hammer SWE and Engineering Routines: Explanatory Artifact. For the approved import architecture change, produce one small data-flow diagram with source anchors, decisions, and verification limitations. Do not add a new runtime dependency for the diagram.
 
 Select only the routine that helps the current task. A small typo, copy change, or localized bug with obvious behavior normally needs existing tests and a clear PR summary, not a benchmark campaign or new explanatory file. If both routines apply, put the measurements in the same acceptance package rather than creating duplicate reports. Use existing `skills/benchmark-optimization-loop/SKILL.md` and `skills/code-tour/SKILL.md` where available; neither is a prerequisite for this guide.
