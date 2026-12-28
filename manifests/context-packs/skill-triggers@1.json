@@ -1,16 +1,16 @@
 {
   "coverage": {
-    "skills": 329,
-    "withTriggers": 44
+    "skills": 330,
+    "withTriggers": 45
   },
-  "generatedAt": "2026-10-30T00:01:34.569Z",
+  "generatedAt": "2026-12-28T23:17:30.940Z",
   "id": "skill-triggers@1",
   "model": {
     "effort": null,
     "id": "hand-seeded",
     "source": "manual-curation-pending-regeneration"
   },
-  "registryDigest": "f5df601952d3e381de884ddf6586d97c0fd4da67addc71f5955e25d8c9b6ef26",
+  "registryDigest": "c8c5a990ac49258006212f2d19f04dcdd74af6f417f252623e1cfd3be251c817",
   "schemaVersion": 1,
   "triggers": {
     "skill:agent-runtime-gateway-smoke-test": [
@@ -223,6 +223,16 @@
       "autoscaling config",
       "configmap secrets"
     ],
+    "skill:multi-agent-research-analyst": [
+      "weekly multi-agent research brief",
+      "evaluate multi-agent software development research",
+      "review independent code review evidence",
+      "compare role-based agent handoffs",
+      "measure subagent token efficiency",
+      "review multi-agent development paper",
+      "design controlled agent workflow experiment",
+      "compare single-agent and multi-agent development"
+    ],
     "skill:orch-fix-defect": [
       "fix a bug",
       "broken behavior",
@@ -393,5 +403,5 @@
       "resume hammer swe task"
     ]
   },
-  "triggersDigest": "21b6beb20ef076404c4aec294fd0f2ca7db5e32ade072adbdd3eddb1494e00f1"
+  "triggersDigest": "2dc320612a00beb51e88b90c51363d4f40eb0b7dc8ca23c7daeb1a3f4ffe6aea"
 }
