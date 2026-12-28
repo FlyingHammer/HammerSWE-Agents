@@ -606,6 +606,7 @@
       "paths": [
         "skills/deep-research",
         "skills/exa-search",
+        "skills/multi-agent-research-analyst",
         "skills/research-ops",
         "skills/osint-investigation",
         "skills/scientific-db-openalex-database",

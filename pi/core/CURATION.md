@@ -1,6 +1,6 @@
 # Curation
 
-pi/core includes 138 of 328 skills and 24 of 99 commands from the root of ECC.
+pi/core includes 138 of 330 skills and 24 of 99 commands from the root of ECC.
 Everything excluded is listed here with its reason.
 
 ## Rules
@@ -84,6 +84,7 @@ Exclude anything that:
 | `github-ops` | makes GitHub API calls via gh at runtime |
 | `google-workspace-ops` | wraps Google Workspace SaaS |
 | `growth-log` | ECC learning-log workflow |
+| `hammer-swe` | requires Hammer task CLI and Codex or Claude Code native orchestration |
 | `healthcare-cdss-patterns` | healthcare niche domain pack |
 | `healthcare-emr-patterns` | healthcare niche domain pack |
 | `healthcare-eval-harness` | healthcare niche domain pack |
@@ -119,6 +120,7 @@ Exclude anything that:
 | `marketing-campaign` | marketing |
 | `master-agreement-generator` | legal docs niche |
 | `messages-ops` | messaging ops skill |
+| `multi-agent-research-analyst` | requires network research for current papers, reports and repositories |
 | `nanoclaw-repl` | ECC product-specific REPL |
 | `nasiko-control-plane` | venture-specific nasiko-* |
 | `netmiko-ssh-automation` | network-device ops niche; SSH at runtime |

@@ -9,6 +9,14 @@ description: Evaluate new evidence on multi-agent software development, role-bas
 
 Improve verified software delivery quality per unit of compute and human effort, not agent count. Research and recommend only; do not change code, launch coding agents, or adopt policies without approval.
 
+## When to Activate
+
+Use for a scheduled research brief, evidence review of a supplied study, or a controlled workflow experiment proposal. Do not invoke for routine implementation or merge decisions.
+
+## Anti-Patterns
+
+Do not infer performance from vendor claims, compare unequal budgets as equivalent, invent missing values, or adopt unvalidated practices. Do not start coding or change repositories as part of research.
+
 ## Research workflow
 
 1. Define the question and scope. For a weekly brief, prioritize the preceding seven days and materially revised work; deduplicate against previous reports when available. For an on-demand review, use the supplied source or topic.
